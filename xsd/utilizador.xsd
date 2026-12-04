@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  utilizador.xsd - Dados do utilizador que faz o aluguer.
+  Usa tipos de tipos.xsd. Incluído por rede.xsd.
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <xs:complexType name="moradaTipo">
+    <xs:sequence>
+      <xs:element name="rua" type="textoCurtoTipo"/>
+      <xs:element name="codigoPostal" type="codigoPostalTipo"/>
+      <xs:element name="localidade" type="textoCurtoTipo"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="utilizadorTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Utilizador identificado pelo número do cartão de cidadão (atributo cc).</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="nome" type="textoCurtoTipo"/>
+      <xs:element name="morada" type="moradaTipo"/>
+      <xs:element name="nif" type="nifTipo"/>
+      <xs:element name="email" type="emailTipo"/>
+      <xs:element name="telefone" type="telefoneTipo"/>
+      <xs:element name="dataNascimento" type="dataNascimentoTipo"/>
+    </xs:sequence>
+    <xs:attribute name="cc" type="ccTipo" use="required"/>
+  </xs:complexType>
+
+</xs:schema>

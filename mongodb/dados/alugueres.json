@@ -1,0 +1,5779 @@
+[
+  {
+    "numero": 1,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "11236547",
+      "nome": "Manuel António Pinto",
+      "morada": {
+        "rua": "Rua Central, 5",
+        "codigoPostal": "4610-310",
+        "localidade": "Idães"
+      },
+      "nif": "187452369",
+      "email": "manuel.pinto@sapo.pt",
+      "telefone": "255321478",
+      "dataNascimento": {
+        "$date": "1965-10-09T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000017",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2020,
+      "estadoConservacao": "mau",
+      "bateria": 97
+    },
+    "dataLevantamento": {
+      "$date": "2026-01-03T18:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-01-03T19:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-01-03T19:50:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 3.17,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 2,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "15874123",
+      "nome": "Carla Marisa Ribeiro",
+      "morada": {
+        "rua": "Rua do Mosteiro, 8",
+        "codigoPostal": "4610-640",
+        "localidade": "Pombeiro"
+      },
+      "nif": "257896412",
+      "email": "carla.ribeiro@gmail.com",
+      "telefone": "917896543",
+      "dataNascimento": {
+        "$date": "2001-11-02T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000018",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2025,
+      "estadoConservacao": "novo",
+      "bateria": 91
+    },
+    "dataLevantamento": {
+      "$date": "2026-01-04T10:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-01-04T13:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-01-04T13:19:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 6.63,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 3,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "14789632",
+      "nome": "Inês Carvalho Neto",
+      "morada": {
+        "rua": "Avenida Dr. Leonardo Coimbra, 77",
+        "codigoPostal": "4610-105",
+        "localidade": "Felgueiras"
+      },
+      "nif": "248963257",
+      "email": "ines.neto@hotmail.com",
+      "telefone": "963258741",
+      "dataNascimento": {
+        "$date": "1999-06-03T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000009",
+      "marca": "Btwin",
+      "modelo": "Riverside 500",
+      "tipo": "convencional",
+      "anoFabrico": 2017,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-01-07T07:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-01-07T09:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-01-07T08:56:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 1.43,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 4,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000016",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom",
+      "bateria": 88
+    },
+    "dataLevantamento": {
+      "$date": "2026-01-16T12:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-01-16T14:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-01-16T14:26:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 3.87,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 5,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000016",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom",
+      "bateria": 88
+    },
+    "dataLevantamento": {
+      "$date": "2026-01-18T11:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-01-18T15:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-01-18T15:22:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 7.73,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 6,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000018",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2025,
+      "estadoConservacao": "novo",
+      "bateria": 91
+    },
+    "dataLevantamento": {
+      "$date": "2026-01-20T17:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-01-20T18:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-01-20T18:05:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 2.17,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 7,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "17852369",
+      "nome": "Gabriela Mendes",
+      "morada": {
+        "rua": "Rua da Escola, 56",
+        "codigoPostal": "4615-601",
+        "localidade": "Lixa"
+      },
+      "nif": "271458963",
+      "email": "gabriela.mendes@gmail.com",
+      "telefone": "938521476",
+      "dataNascimento": {
+        "$date": "2009-02-11T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000015",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "razoavel",
+      "bateria": 63
+    },
+    "dataLevantamento": {
+      "$date": "2026-02-02T08:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-02-02T11:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-02-02T11:22:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 5.23,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 8,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0401",
+      "nome": "Idães Centro",
+      "freguesia": "Idães"
+    },
+    "utilizador": {
+      "cc": "13698521",
+      "nome": "Hugo Alexandre Sousa",
+      "morada": {
+        "rua": "Rua de São Jorge, 9",
+        "codigoPostal": "4610-210",
+        "localidade": "Felgueiras"
+      },
+      "nif": "236985214",
+      "email": "hugo.sousa@gmail.com",
+      "telefone": "916325874",
+      "dataNascimento": {
+        "$date": "1995-12-25T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000006",
+      "marca": "Giant",
+      "modelo": "Escape 3",
+      "tipo": "convencional",
+      "anoFabrico": 2020,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-02-10T09:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-02-10T12:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-02-10T12:11:00.000Z"
+    },
+    "estacaoDevolucao": "BP0401",
+    "preco": {
+      "valor": 2.68,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 9,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000001",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-02-12T10:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-02-12T12:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-02-12T12:31:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 1.77,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 10,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000001",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-02-12T15:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-02-12T18:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-02-12T18:44:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 3.23,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 11,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000012",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 99
+    },
+    "dataLevantamento": {
+      "$date": "2026-02-17T15:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-02-17T16:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-02-17T16:27:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 1.9,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 12,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000013",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 100
+    },
+    "dataLevantamento": {
+      "$date": "2026-03-08T20:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-03-08T22:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-03-08T22:31:00.000Z"
+    },
+    "estacaoDevolucao": "BP0201",
+    "preco": {
+      "valor": 4.03,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 13,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "13698521",
+      "nome": "Hugo Alexandre Sousa",
+      "morada": {
+        "rua": "Rua de São Jorge, 9",
+        "codigoPostal": "4610-210",
+        "localidade": "Felgueiras"
+      },
+      "nif": "236985214",
+      "email": "hugo.sousa@gmail.com",
+      "telefone": "916325874",
+      "dataNascimento": {
+        "$date": "1995-12-25T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000002",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-03-13T17:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-03-13T20:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-03-13T20:58:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 3.22,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 14,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000007",
+      "marca": "Cube",
+      "modelo": "Hyde",
+      "tipo": "convencional",
+      "anoFabrico": 2022,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-03-16T19:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-03-16T21:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-03-16T21:26:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 1.93,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 15,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000004",
+      "marca": "Trek",
+      "modelo": "FX 2",
+      "tipo": "convencional",
+      "anoFabrico": 2021,
+      "estadoConservacao": "novo"
+    },
+    "dataLevantamento": {
+      "$date": "2026-03-20T10:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-03-20T14:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-03-20T14:23:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 4.13,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 16,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000012",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 99
+    },
+    "dataLevantamento": {
+      "$date": "2026-03-21T18:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-03-21T20:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-03-21T20:56:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 4.87,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 17,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13698521",
+      "nome": "Hugo Alexandre Sousa",
+      "morada": {
+        "rua": "Rua de São Jorge, 9",
+        "codigoPostal": "4610-210",
+        "localidade": "Felgueiras"
+      },
+      "nif": "236985214",
+      "email": "hugo.sousa@gmail.com",
+      "telefone": "916325874",
+      "dataNascimento": {
+        "$date": "1995-12-25T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000016",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom",
+      "bateria": 88
+    },
+    "dataLevantamento": {
+      "$date": "2026-03-22T14:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-03-22T14:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-03-22T14:25:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 0.5,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 18,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000003",
+      "marca": "Trek",
+      "modelo": "FX 2",
+      "tipo": "convencional",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-03-26T10:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-03-26T11:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-03-26T11:35:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 0.83,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 19,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13698521",
+      "nome": "Hugo Alexandre Sousa",
+      "morada": {
+        "rua": "Rua de São Jorge, 9",
+        "codigoPostal": "4610-210",
+        "localidade": "Felgueiras"
+      },
+      "nif": "236985214",
+      "email": "hugo.sousa@gmail.com",
+      "telefone": "916325874",
+      "dataNascimento": {
+        "$date": "1995-12-25T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000016",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom",
+      "bateria": 88
+    },
+    "dataLevantamento": {
+      "$date": "2026-03-31T20:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-03-31T21:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-03-31T22:04:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 3.13,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 20,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "11236547",
+      "nome": "Manuel António Pinto",
+      "morada": {
+        "rua": "Rua Central, 5",
+        "codigoPostal": "4610-310",
+        "localidade": "Idães"
+      },
+      "nif": "187452369",
+      "email": "manuel.pinto@sapo.pt",
+      "telefone": "255321478",
+      "dataNascimento": {
+        "$date": "1965-10-09T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000013",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 100
+    },
+    "dataLevantamento": {
+      "$date": "2026-04-01T15:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-04-01T15:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-04-01T15:49:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 1.63,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 21,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "12365478",
+      "nome": "Diogo Filipe Moreira",
+      "morada": {
+        "rua": "Rua Dr. Magalhães Lemos, 3",
+        "codigoPostal": "4615-628",
+        "localidade": "Lixa"
+      },
+      "nif": "219874563",
+      "email": "diogo.moreira@outlook.pt",
+      "telefone": "965478123",
+      "dataNascimento": {
+        "$date": "1985-01-30T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000012",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 99
+    },
+    "dataLevantamento": {
+      "$date": "2026-04-14T15:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-04-14T16:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-04-14T17:08:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 2.77,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 22,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "15963247",
+      "nome": "Leonor Faria",
+      "morada": {
+        "rua": "Rua do Outeiro, 12",
+        "codigoPostal": "4610-650",
+        "localidade": "Pombeiro"
+      },
+      "nif": "259632147",
+      "email": "leonor.faria@gmail.com",
+      "telefone": "927418536",
+      "dataNascimento": {
+        "$date": "2003-08-27T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000013",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 100
+    },
+    "dataLevantamento": {
+      "$date": "2026-04-17T20:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-04-18T00:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-04-18T00:19:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 8.13,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 23,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "15874123",
+      "nome": "Carla Marisa Ribeiro",
+      "morada": {
+        "rua": "Rua do Mosteiro, 8",
+        "codigoPostal": "4610-640",
+        "localidade": "Pombeiro"
+      },
+      "nif": "257896412",
+      "email": "carla.ribeiro@gmail.com",
+      "telefone": "917896543",
+      "dataNascimento": {
+        "$date": "2001-11-02T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000001",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-04-20T08:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-04-20T12:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-04-20T12:15:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 4.25,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 24,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000007",
+      "marca": "Cube",
+      "modelo": "Hyde",
+      "tipo": "convencional",
+      "anoFabrico": 2022,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-04-21T15:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-04-21T17:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-04-21T16:37:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 1.62,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 25,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000017",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2020,
+      "estadoConservacao": "mau",
+      "bateria": 97
+    },
+    "dataLevantamento": {
+      "$date": "2026-04-23T12:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-04-23T16:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-04-23T16:57:00.000Z"
+    },
+    "estacaoDevolucao": "BP0201",
+    "preco": {
+      "valor": 8.4,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 26,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000010",
+      "marca": "Specialized",
+      "modelo": "Turbo Vado 3.0",
+      "tipo": "eletrica",
+      "anoFabrico": 2022,
+      "estadoConservacao": "bom",
+      "bateria": 50
+    },
+    "dataLevantamento": {
+      "$date": "2026-04-24T14:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-04-24T14:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-04-24T14:44:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 0.97,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 27,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "12587496",
+      "nome": "João Pedro Magalhães",
+      "morada": {
+        "rua": "Rua das Flores, 31",
+        "codigoPostal": "4615-655",
+        "localidade": "Lixa"
+      },
+      "nif": "224785196",
+      "email": "joao.magalhaes@gmail.com",
+      "telefone": "914785263",
+      "dataNascimento": {
+        "$date": "1988-04-16T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000002",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-04-27T17:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-04-27T18:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-04-27T19:04:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 2.07,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 28,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000009",
+      "marca": "Btwin",
+      "modelo": "Riverside 500",
+      "tipo": "convencional",
+      "anoFabrico": 2017,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-05-01T08:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-05-01T09:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-05-01T08:59:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 0.5,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 29,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0401",
+      "nome": "Idães Centro",
+      "freguesia": "Idães"
+    },
+    "utilizador": {
+      "cc": "15963247",
+      "nome": "Leonor Faria",
+      "morada": {
+        "rua": "Rua do Outeiro, 12",
+        "codigoPostal": "4610-650",
+        "localidade": "Pombeiro"
+      },
+      "nif": "259632147",
+      "email": "leonor.faria@gmail.com",
+      "telefone": "927418536",
+      "dataNascimento": {
+        "$date": "2003-08-27T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000009",
+      "marca": "Btwin",
+      "modelo": "Riverside 500",
+      "tipo": "convencional",
+      "anoFabrico": 2017,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-05-09T13:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-05-09T14:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-05-09T13:42:00.000Z"
+    },
+    "estacaoDevolucao": "BP0401",
+    "preco": {
+      "valor": 0.5,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 30,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "15874123",
+      "nome": "Carla Marisa Ribeiro",
+      "morada": {
+        "rua": "Rua do Mosteiro, 8",
+        "codigoPostal": "4610-640",
+        "localidade": "Pombeiro"
+      },
+      "nif": "257896412",
+      "email": "carla.ribeiro@gmail.com",
+      "telefone": "917896543",
+      "dataNascimento": {
+        "$date": "2001-11-02T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000001",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-05-10T16:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-05-10T17:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-05-10T17:42:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 1.45,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 31,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0401",
+      "nome": "Idães Centro",
+      "freguesia": "Idães"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000012",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 99
+    },
+    "dataLevantamento": {
+      "$date": "2026-05-10T20:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-05-10T21:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-05-10T21:13:00.000Z"
+    },
+    "estacaoDevolucao": "BP0401",
+    "preco": {
+      "valor": 1.93,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 32,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0401",
+      "nome": "Idães Centro",
+      "freguesia": "Idães"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000014",
+      "marca": "Riese & Müller",
+      "modelo": "Charger4",
+      "tipo": "eletrica",
+      "anoFabrico": 2024,
+      "estadoConservacao": "novo",
+      "bateria": 48
+    },
+    "dataLevantamento": {
+      "$date": "2026-05-12T09:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-05-12T11:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-05-12T11:16:00.000Z"
+    },
+    "estacaoDevolucao": "BP0401",
+    "preco": {
+      "valor": 3.53,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 33,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000005",
+      "marca": "Giant",
+      "modelo": "Escape 3",
+      "tipo": "convencional",
+      "anoFabrico": 2018,
+      "estadoConservacao": "mau"
+    },
+    "dataLevantamento": {
+      "$date": "2026-05-14T11:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-05-14T13:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-05-14T12:35:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 1.58,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 34,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000006",
+      "marca": "Giant",
+      "modelo": "Escape 3",
+      "tipo": "convencional",
+      "anoFabrico": 2020,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-05-24T16:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-05-24T17:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-05-24T16:55:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 0.5,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 35,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "15874123",
+      "nome": "Carla Marisa Ribeiro",
+      "morada": {
+        "rua": "Rua do Mosteiro, 8",
+        "codigoPostal": "4610-640",
+        "localidade": "Pombeiro"
+      },
+      "nif": "257896412",
+      "email": "carla.ribeiro@gmail.com",
+      "telefone": "917896543",
+      "dataNascimento": {
+        "$date": "2001-11-02T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000001",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-05-24T19:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-05-24T22:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-05-24T22:00:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 3.0,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 36,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "12365478",
+      "nome": "Diogo Filipe Moreira",
+      "morada": {
+        "rua": "Rua Dr. Magalhães Lemos, 3",
+        "codigoPostal": "4615-628",
+        "localidade": "Lixa"
+      },
+      "nif": "219874563",
+      "email": "diogo.moreira@outlook.pt",
+      "telefone": "965478123",
+      "dataNascimento": {
+        "$date": "1985-01-30T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000018",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2025,
+      "estadoConservacao": "novo",
+      "bateria": 91
+    },
+    "dataLevantamento": {
+      "$date": "2026-05-28T10:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-05-28T12:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-05-28T12:44:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 4.47,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 37,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "12365478",
+      "nome": "Diogo Filipe Moreira",
+      "morada": {
+        "rua": "Rua Dr. Magalhães Lemos, 3",
+        "codigoPostal": "4615-628",
+        "localidade": "Lixa"
+      },
+      "nif": "219874563",
+      "email": "diogo.moreira@outlook.pt",
+      "telefone": "965478123",
+      "dataNascimento": {
+        "$date": "1985-01-30T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000015",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "razoavel",
+      "bateria": 63
+    },
+    "dataLevantamento": {
+      "$date": "2026-05-29T18:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-05-29T19:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-05-29T20:04:00.000Z"
+    },
+    "estacaoDevolucao": "BP0201",
+    "preco": {
+      "valor": 2.63,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 38,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "11236547",
+      "nome": "Manuel António Pinto",
+      "morada": {
+        "rua": "Rua Central, 5",
+        "codigoPostal": "4610-310",
+        "localidade": "Idães"
+      },
+      "nif": "187452369",
+      "email": "manuel.pinto@sapo.pt",
+      "telefone": "255321478",
+      "dataNascimento": {
+        "$date": "1965-10-09T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000003",
+      "marca": "Trek",
+      "modelo": "FX 2",
+      "tipo": "convencional",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-05-30T12:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-05-30T16:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-05-30T16:57:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 4.2,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 39,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000006",
+      "marca": "Giant",
+      "modelo": "Escape 3",
+      "tipo": "convencional",
+      "anoFabrico": 2020,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-06-03T11:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-06-03T11:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-06-03T11:59:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 0.73,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 40,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "14789632",
+      "nome": "Inês Carvalho Neto",
+      "morada": {
+        "rua": "Avenida Dr. Leonardo Coimbra, 77",
+        "codigoPostal": "4610-105",
+        "localidade": "Felgueiras"
+      },
+      "nif": "248963257",
+      "email": "ines.neto@hotmail.com",
+      "telefone": "963258741",
+      "dataNascimento": {
+        "$date": "1999-06-03T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000006",
+      "marca": "Giant",
+      "modelo": "Escape 3",
+      "tipo": "convencional",
+      "anoFabrico": 2020,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-06-04T17:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-06-04T21:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-06-04T21:39:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 4.65,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 41,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "15963247",
+      "nome": "Leonor Faria",
+      "morada": {
+        "rua": "Rua do Outeiro, 12",
+        "codigoPostal": "4610-650",
+        "localidade": "Pombeiro"
+      },
+      "nif": "259632147",
+      "email": "leonor.faria@gmail.com",
+      "telefone": "927418536",
+      "dataNascimento": {
+        "$date": "2003-08-27T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000018",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2025,
+      "estadoConservacao": "novo",
+      "bateria": 91
+    },
+    "dataLevantamento": {
+      "$date": "2026-06-05T14:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-06-05T16:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-06-05T16:36:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 3.7,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 42,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "12587496",
+      "nome": "João Pedro Magalhães",
+      "morada": {
+        "rua": "Rua das Flores, 31",
+        "codigoPostal": "4615-655",
+        "localidade": "Lixa"
+      },
+      "nif": "224785196",
+      "email": "joao.magalhaes@gmail.com",
+      "telefone": "914785263",
+      "dataNascimento": {
+        "$date": "1988-04-16T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000018",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2025,
+      "estadoConservacao": "novo",
+      "bateria": 91
+    },
+    "dataLevantamento": {
+      "$date": "2026-06-14T08:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-06-14T10:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-06-14T09:58:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 3.93,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 43,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "12587496",
+      "nome": "João Pedro Magalhães",
+      "morada": {
+        "rua": "Rua das Flores, 31",
+        "codigoPostal": "4615-655",
+        "localidade": "Lixa"
+      },
+      "nif": "224785196",
+      "email": "joao.magalhaes@gmail.com",
+      "telefone": "914785263",
+      "dataNascimento": {
+        "$date": "1988-04-16T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000008",
+      "marca": "Cube",
+      "modelo": "Hyde",
+      "tipo": "convencional",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo"
+    },
+    "dataLevantamento": {
+      "$date": "2026-06-17T19:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-06-17T20:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-06-17T20:33:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 1.05,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 44,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "12365478",
+      "nome": "Diogo Filipe Moreira",
+      "morada": {
+        "rua": "Rua Dr. Magalhães Lemos, 3",
+        "codigoPostal": "4615-628",
+        "localidade": "Lixa"
+      },
+      "nif": "219874563",
+      "email": "diogo.moreira@outlook.pt",
+      "telefone": "965478123",
+      "dataNascimento": {
+        "$date": "1985-01-30T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000006",
+      "marca": "Giant",
+      "modelo": "Escape 3",
+      "tipo": "convencional",
+      "anoFabrico": 2020,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-06-17T20:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-06-17T22:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-06-17T22:19:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 1.82,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 45,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "15963247",
+      "nome": "Leonor Faria",
+      "morada": {
+        "rua": "Rua do Outeiro, 12",
+        "codigoPostal": "4610-650",
+        "localidade": "Pombeiro"
+      },
+      "nif": "259632147",
+      "email": "leonor.faria@gmail.com",
+      "telefone": "927418536",
+      "dataNascimento": {
+        "$date": "2003-08-27T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000007",
+      "marca": "Cube",
+      "modelo": "Hyde",
+      "tipo": "convencional",
+      "anoFabrico": 2022,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-06-21T17:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-06-21T20:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-06-21T19:50:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 2.83,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 46,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000005",
+      "marca": "Giant",
+      "modelo": "Escape 3",
+      "tipo": "convencional",
+      "anoFabrico": 2018,
+      "estadoConservacao": "mau"
+    },
+    "dataLevantamento": {
+      "$date": "2026-06-26T16:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-06-26T18:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-06-26T18:35:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 1.83,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 47,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "15963247",
+      "nome": "Leonor Faria",
+      "morada": {
+        "rua": "Rua do Outeiro, 12",
+        "codigoPostal": "4610-650",
+        "localidade": "Pombeiro"
+      },
+      "nif": "259632147",
+      "email": "leonor.faria@gmail.com",
+      "telefone": "927418536",
+      "dataNascimento": {
+        "$date": "2003-08-27T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000006",
+      "marca": "Giant",
+      "modelo": "Escape 3",
+      "tipo": "convencional",
+      "anoFabrico": 2020,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-06-26T20:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-06-26T21:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-06-26T21:47:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 1.53,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 48,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "14789632",
+      "nome": "Inês Carvalho Neto",
+      "morada": {
+        "rua": "Avenida Dr. Leonardo Coimbra, 77",
+        "codigoPostal": "4610-105",
+        "localidade": "Felgueiras"
+      },
+      "nif": "248963257",
+      "email": "ines.neto@hotmail.com",
+      "telefone": "963258741",
+      "dataNascimento": {
+        "$date": "1999-06-03T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000014",
+      "marca": "Riese & Müller",
+      "modelo": "Charger4",
+      "tipo": "eletrica",
+      "anoFabrico": 2024,
+      "estadoConservacao": "novo",
+      "bateria": 48
+    },
+    "dataLevantamento": {
+      "$date": "2026-06-27T15:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-06-27T16:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-06-27T17:01:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 4.03,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 49,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000016",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom",
+      "bateria": 88
+    },
+    "dataLevantamento": {
+      "$date": "2026-06-27T20:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-06-27T21:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-06-27T21:44:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 2.97,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 50,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000001",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-03T11:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-03T13:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-03T13:37:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 2.12,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 51,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "12365478",
+      "nome": "Diogo Filipe Moreira",
+      "morada": {
+        "rua": "Rua Dr. Magalhães Lemos, 3",
+        "codigoPostal": "4615-628",
+        "localidade": "Lixa"
+      },
+      "nif": "219874563",
+      "email": "diogo.moreira@outlook.pt",
+      "telefone": "965478123",
+      "dataNascimento": {
+        "$date": "1985-01-30T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000014",
+      "marca": "Riese & Müller",
+      "modelo": "Charger4",
+      "tipo": "eletrica",
+      "anoFabrico": 2024,
+      "estadoConservacao": "novo",
+      "bateria": 48
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-04T13:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-04T16:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-04T17:21:00.000Z"
+    },
+    "estacaoDevolucao": "BP0201",
+    "preco": {
+      "valor": 7.2,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 52,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000005",
+      "marca": "Giant",
+      "modelo": "Escape 3",
+      "tipo": "convencional",
+      "anoFabrico": 2018,
+      "estadoConservacao": "mau"
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-05T16:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-05T19:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-05T19:57:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 3.45,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 53,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "11478523",
+      "nome": "Fernando José Teixeira",
+      "morada": {
+        "rua": "Rua da Estação, 210",
+        "codigoPostal": "4610-104",
+        "localidade": "Felgueiras"
+      },
+      "nif": "198745632",
+      "email": "fernando.teixeira@sapo.pt",
+      "telefone": "253914785",
+      "dataNascimento": {
+        "$date": "1972-09-08T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000001",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-06T07:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-06T08:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-06T08:43:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 1.72,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 54,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13698521",
+      "nome": "Hugo Alexandre Sousa",
+      "morada": {
+        "rua": "Rua de São Jorge, 9",
+        "codigoPostal": "4610-210",
+        "localidade": "Felgueiras"
+      },
+      "nif": "236985214",
+      "email": "hugo.sousa@gmail.com",
+      "telefone": "916325874",
+      "dataNascimento": {
+        "$date": "1995-12-25T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000016",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom",
+      "bateria": 88
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-08T20:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-09T00:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-09T00:07:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 8.23,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 55,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "12365478",
+      "nome": "Diogo Filipe Moreira",
+      "morada": {
+        "rua": "Rua Dr. Magalhães Lemos, 3",
+        "codigoPostal": "4615-628",
+        "localidade": "Lixa"
+      },
+      "nif": "219874563",
+      "email": "diogo.moreira@outlook.pt",
+      "telefone": "965478123",
+      "dataNascimento": {
+        "$date": "1985-01-30T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000008",
+      "marca": "Cube",
+      "modelo": "Hyde",
+      "tipo": "convencional",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo"
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-12T13:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-12T14:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-12T14:23:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 0.63,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 56,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0401",
+      "nome": "Idães Centro",
+      "freguesia": "Idães"
+    },
+    "utilizador": {
+      "cc": "15963247",
+      "nome": "Leonor Faria",
+      "morada": {
+        "rua": "Rua do Outeiro, 12",
+        "codigoPostal": "4610-650",
+        "localidade": "Pombeiro"
+      },
+      "nif": "259632147",
+      "email": "leonor.faria@gmail.com",
+      "telefone": "927418536",
+      "dataNascimento": {
+        "$date": "2003-08-27T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000001",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-13T17:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-13T19:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-13T19:29:00.000Z"
+    },
+    "estacaoDevolucao": "BP0401",
+    "preco": {
+      "valor": 2.48,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 57,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000003",
+      "marca": "Trek",
+      "modelo": "FX 2",
+      "tipo": "convencional",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-14T11:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-14T12:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-14T13:10:00.000Z"
+    },
+    "estacaoDevolucao": "BP0201",
+    "preco": {
+      "valor": 1.67,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 58,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000003",
+      "marca": "Trek",
+      "modelo": "FX 2",
+      "tipo": "convencional",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-14T16:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-14T19:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-14T19:30:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 3.0,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 59,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000017",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2020,
+      "estadoConservacao": "mau",
+      "bateria": 97
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-15T17:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-15T18:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-15T17:57:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 0.5,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 60,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "11478523",
+      "nome": "Fernando José Teixeira",
+      "morada": {
+        "rua": "Rua da Estação, 210",
+        "codigoPostal": "4610-104",
+        "localidade": "Felgueiras"
+      },
+      "nif": "198745632",
+      "email": "fernando.teixeira@sapo.pt",
+      "telefone": "253914785",
+      "dataNascimento": {
+        "$date": "1972-09-08T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000002",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-16T15:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-16T18:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-16T17:52:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 2.87,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 61,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "14789632",
+      "nome": "Inês Carvalho Neto",
+      "morada": {
+        "rua": "Avenida Dr. Leonardo Coimbra, 77",
+        "codigoPostal": "4610-105",
+        "localidade": "Felgueiras"
+      },
+      "nif": "248963257",
+      "email": "ines.neto@hotmail.com",
+      "telefone": "963258741",
+      "dataNascimento": {
+        "$date": "1999-06-03T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000005",
+      "marca": "Giant",
+      "modelo": "Escape 3",
+      "tipo": "convencional",
+      "anoFabrico": 2018,
+      "estadoConservacao": "mau"
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-17T10:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-17T13:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-17T13:46:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 3.27,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 62,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000014",
+      "marca": "Riese & Müller",
+      "modelo": "Charger4",
+      "tipo": "eletrica",
+      "anoFabrico": 2024,
+      "estadoConservacao": "novo",
+      "bateria": 48
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-21T13:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-21T15:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-21T15:53:00.000Z"
+    },
+    "estacaoDevolucao": "BP0401",
+    "preco": {
+      "valor": 4.27,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 63,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000018",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2025,
+      "estadoConservacao": "novo",
+      "bateria": 91
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-21T15:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-21T18:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-21T18:53:00.000Z"
+    },
+    "estacaoDevolucao": "BP0201",
+    "preco": {
+      "valor": 6.27,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 64,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000014",
+      "marca": "Riese & Müller",
+      "modelo": "Charger4",
+      "tipo": "eletrica",
+      "anoFabrico": 2024,
+      "estadoConservacao": "novo",
+      "bateria": 48
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-23T15:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-23T15:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-23T16:25:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 2.33,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 65,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "12365478",
+      "nome": "Diogo Filipe Moreira",
+      "morada": {
+        "rua": "Rua Dr. Magalhães Lemos, 3",
+        "codigoPostal": "4615-628",
+        "localidade": "Lixa"
+      },
+      "nif": "219874563",
+      "email": "diogo.moreira@outlook.pt",
+      "telefone": "965478123",
+      "dataNascimento": {
+        "$date": "1985-01-30T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000017",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2020,
+      "estadoConservacao": "mau",
+      "bateria": 97
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-23T18:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-23T19:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-23T19:16:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 1.53,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 66,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000017",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2020,
+      "estadoConservacao": "mau",
+      "bateria": 97
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-25T11:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-25T14:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-25T14:10:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 6.33,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 67,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "17852369",
+      "nome": "Gabriela Mendes",
+      "morada": {
+        "rua": "Rua da Escola, 56",
+        "codigoPostal": "4615-601",
+        "localidade": "Lixa"
+      },
+      "nif": "271458963",
+      "email": "gabriela.mendes@gmail.com",
+      "telefone": "938521476",
+      "dataNascimento": {
+        "$date": "2009-02-11T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000004",
+      "marca": "Trek",
+      "modelo": "FX 2",
+      "tipo": "convencional",
+      "anoFabrico": 2021,
+      "estadoConservacao": "novo"
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-26T10:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-26T10:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-26T10:58:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 0.97,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 68,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000013",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 100
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-26T15:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-26T16:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-26T17:13:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 3.93,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 69,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "14789632",
+      "nome": "Inês Carvalho Neto",
+      "morada": {
+        "rua": "Avenida Dr. Leonardo Coimbra, 77",
+        "codigoPostal": "4610-105",
+        "localidade": "Felgueiras"
+      },
+      "nif": "248963257",
+      "email": "ines.neto@hotmail.com",
+      "telefone": "963258741",
+      "dataNascimento": {
+        "$date": "1999-06-03T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000017",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2020,
+      "estadoConservacao": "mau",
+      "bateria": 97
+    },
+    "dataLevantamento": {
+      "$date": "2026-07-27T13:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-07-27T17:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-07-27T17:13:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 8.43,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 70,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0401",
+      "nome": "Idães Centro",
+      "freguesia": "Idães"
+    },
+    "utilizador": {
+      "cc": "13698521",
+      "nome": "Hugo Alexandre Sousa",
+      "morada": {
+        "rua": "Rua de São Jorge, 9",
+        "codigoPostal": "4610-210",
+        "localidade": "Felgueiras"
+      },
+      "nif": "236985214",
+      "email": "hugo.sousa@gmail.com",
+      "telefone": "916325874",
+      "dataNascimento": {
+        "$date": "1995-12-25T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000002",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-02T20:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-02T21:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-02T21:28:00.000Z"
+    },
+    "estacaoDevolucao": "BP0401",
+    "preco": {
+      "valor": 1.22,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 71,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "15874123",
+      "nome": "Carla Marisa Ribeiro",
+      "morada": {
+        "rua": "Rua do Mosteiro, 8",
+        "codigoPostal": "4610-640",
+        "localidade": "Pombeiro"
+      },
+      "nif": "257896412",
+      "email": "carla.ribeiro@gmail.com",
+      "telefone": "917896543",
+      "dataNascimento": {
+        "$date": "2001-11-02T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000004",
+      "marca": "Trek",
+      "modelo": "FX 2",
+      "tipo": "convencional",
+      "anoFabrico": 2021,
+      "estadoConservacao": "novo"
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-02T20:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-02T22:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-02T23:10:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 2.67,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 72,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000012",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 99
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-04T09:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-04T12:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-04T12:13:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 6.43,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 73,
+    "estado": "cancelado",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "12587496",
+      "nome": "João Pedro Magalhães",
+      "morada": {
+        "rua": "Rua das Flores, 31",
+        "codigoPostal": "4615-655",
+        "localidade": "Lixa"
+      },
+      "nif": "224785196",
+      "email": "joao.magalhaes@gmail.com",
+      "telefone": "914785263",
+      "dataNascimento": {
+        "$date": "1988-04-16T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000016",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom",
+      "bateria": 88
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-05T12:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-05T14:15:00.000Z"
+    },
+    "preco": {
+      "valor": 0.0,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 74,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "15963247",
+      "nome": "Leonor Faria",
+      "morada": {
+        "rua": "Rua do Outeiro, 12",
+        "codigoPostal": "4610-650",
+        "localidade": "Pombeiro"
+      },
+      "nif": "259632147",
+      "email": "leonor.faria@gmail.com",
+      "telefone": "927418536",
+      "dataNascimento": {
+        "$date": "2003-08-27T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000017",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2020,
+      "estadoConservacao": "mau",
+      "bateria": 97
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-05T14:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-05T18:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-05T17:39:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 7.3,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 75,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "17852369",
+      "nome": "Gabriela Mendes",
+      "morada": {
+        "rua": "Rua da Escola, 56",
+        "codigoPostal": "4615-601",
+        "localidade": "Lixa"
+      },
+      "nif": "271458963",
+      "email": "gabriela.mendes@gmail.com",
+      "telefone": "938521476",
+      "dataNascimento": {
+        "$date": "2009-02-11T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000011",
+      "marca": "Specialized",
+      "modelo": "Turbo Vado 3.0",
+      "tipo": "eletrica",
+      "anoFabrico": 2022,
+      "estadoConservacao": "bom",
+      "bateria": 75
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-06T10:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-06T12:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-06T12:11:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 3.87,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 76,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "14789632",
+      "nome": "Inês Carvalho Neto",
+      "morada": {
+        "rua": "Avenida Dr. Leonardo Coimbra, 77",
+        "codigoPostal": "4610-105",
+        "localidade": "Felgueiras"
+      },
+      "nif": "248963257",
+      "email": "ines.neto@hotmail.com",
+      "telefone": "963258741",
+      "dataNascimento": {
+        "$date": "1999-06-03T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000007",
+      "marca": "Cube",
+      "modelo": "Hyde",
+      "tipo": "convencional",
+      "anoFabrico": 2022,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-10T15:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-10T17:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-10T16:51:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 1.1,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 77,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "17852369",
+      "nome": "Gabriela Mendes",
+      "morada": {
+        "rua": "Rua da Escola, 56",
+        "codigoPostal": "4615-601",
+        "localidade": "Lixa"
+      },
+      "nif": "271458963",
+      "email": "gabriela.mendes@gmail.com",
+      "telefone": "938521476",
+      "dataNascimento": {
+        "$date": "2009-02-11T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000013",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 100
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-11T09:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-11T10:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-11T10:53:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 2.27,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 78,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "15874123",
+      "nome": "Carla Marisa Ribeiro",
+      "morada": {
+        "rua": "Rua do Mosteiro, 8",
+        "codigoPostal": "4610-640",
+        "localidade": "Pombeiro"
+      },
+      "nif": "257896412",
+      "email": "carla.ribeiro@gmail.com",
+      "telefone": "917896543",
+      "dataNascimento": {
+        "$date": "2001-11-02T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000016",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom",
+      "bateria": 88
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-11T12:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-11T14:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-11T13:39:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 2.3,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 79,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000001",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-11T15:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-11T19:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-11T19:19:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 3.82,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 80,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000012",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 99
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-12T14:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-12T18:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-12T19:04:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 8.63,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 81,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "11478523",
+      "nome": "Fernando José Teixeira",
+      "morada": {
+        "rua": "Rua da Estação, 210",
+        "codigoPostal": "4610-104",
+        "localidade": "Felgueiras"
+      },
+      "nif": "198745632",
+      "email": "fernando.teixeira@sapo.pt",
+      "telefone": "253914785",
+      "dataNascimento": {
+        "$date": "1972-09-08T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000012",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 99
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-14T08:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-14T12:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-14T12:26:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 7.37,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 82,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "12365478",
+      "nome": "Diogo Filipe Moreira",
+      "morada": {
+        "rua": "Rua Dr. Magalhães Lemos, 3",
+        "codigoPostal": "4615-628",
+        "localidade": "Lixa"
+      },
+      "nif": "219874563",
+      "email": "diogo.moreira@outlook.pt",
+      "telefone": "965478123",
+      "dataNascimento": {
+        "$date": "1985-01-30T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000009",
+      "marca": "Btwin",
+      "modelo": "Riverside 500",
+      "tipo": "convencional",
+      "anoFabrico": 2017,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-17T14:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-17T15:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-17T16:01:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 1.52,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 83,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000005",
+      "marca": "Giant",
+      "modelo": "Escape 3",
+      "tipo": "convencional",
+      "anoFabrico": 2018,
+      "estadoConservacao": "mau"
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-18T16:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-18T20:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-18T19:57:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 3.7,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 84,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "11236547",
+      "nome": "Manuel António Pinto",
+      "morada": {
+        "rua": "Rua Central, 5",
+        "codigoPostal": "4610-310",
+        "localidade": "Idães"
+      },
+      "nif": "187452369",
+      "email": "manuel.pinto@sapo.pt",
+      "telefone": "255321478",
+      "dataNascimento": {
+        "$date": "1965-10-09T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000008",
+      "marca": "Cube",
+      "modelo": "Hyde",
+      "tipo": "convencional",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo"
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-18T19:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-18T21:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-18T20:56:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 1.93,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 85,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "17852369",
+      "nome": "Gabriela Mendes",
+      "morada": {
+        "rua": "Rua da Escola, 56",
+        "codigoPostal": "4615-601",
+        "localidade": "Lixa"
+      },
+      "nif": "271458963",
+      "email": "gabriela.mendes@gmail.com",
+      "telefone": "938521476",
+      "dataNascimento": {
+        "$date": "2009-02-11T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000018",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2025,
+      "estadoConservacao": "novo",
+      "bateria": 91
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-18T19:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-18T20:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-18T20:23:00.000Z"
+    },
+    "estacaoDevolucao": "BP0201",
+    "preco": {
+      "valor": 2.27,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 86,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "12365478",
+      "nome": "Diogo Filipe Moreira",
+      "morada": {
+        "rua": "Rua Dr. Magalhães Lemos, 3",
+        "codigoPostal": "4615-628",
+        "localidade": "Lixa"
+      },
+      "nif": "219874563",
+      "email": "diogo.moreira@outlook.pt",
+      "telefone": "965478123",
+      "dataNascimento": {
+        "$date": "1985-01-30T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000016",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom",
+      "bateria": 88
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-20T14:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-20T16:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-20T17:23:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 5.27,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 87,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000018",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2025,
+      "estadoConservacao": "novo",
+      "bateria": 91
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-22T19:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-22T20:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-22T21:09:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 3.8,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 88,
+    "estado": "cancelado",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000008",
+      "marca": "Cube",
+      "modelo": "Hyde",
+      "tipo": "convencional",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo"
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-25T18:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-25T20:30:00.000Z"
+    },
+    "preco": {
+      "valor": 0.0,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 89,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13698521",
+      "nome": "Hugo Alexandre Sousa",
+      "morada": {
+        "rua": "Rua de São Jorge, 9",
+        "codigoPostal": "4610-210",
+        "localidade": "Felgueiras"
+      },
+      "nif": "236985214",
+      "email": "hugo.sousa@gmail.com",
+      "telefone": "916325874",
+      "dataNascimento": {
+        "$date": "1995-12-25T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000014",
+      "marca": "Riese & Müller",
+      "modelo": "Charger4",
+      "tipo": "eletrica",
+      "anoFabrico": 2024,
+      "estadoConservacao": "novo",
+      "bateria": 48
+    },
+    "dataLevantamento": {
+      "$date": "2026-08-31T17:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-08-31T20:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-08-31T20:23:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 6.77,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 90,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000010",
+      "marca": "Specialized",
+      "modelo": "Turbo Vado 3.0",
+      "tipo": "eletrica",
+      "anoFabrico": 2022,
+      "estadoConservacao": "bom",
+      "bateria": 50
+    },
+    "dataLevantamento": {
+      "$date": "2026-09-01T12:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-09-01T15:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-09-01T15:26:00.000Z"
+    },
+    "estacaoDevolucao": "BP0201",
+    "preco": {
+      "valor": 5.37,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 91,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "15963247",
+      "nome": "Leonor Faria",
+      "morada": {
+        "rua": "Rua do Outeiro, 12",
+        "codigoPostal": "4610-650",
+        "localidade": "Pombeiro"
+      },
+      "nif": "259632147",
+      "email": "leonor.faria@gmail.com",
+      "telefone": "927418536",
+      "dataNascimento": {
+        "$date": "2003-08-27T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000018",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2025,
+      "estadoConservacao": "novo",
+      "bateria": 91
+    },
+    "dataLevantamento": {
+      "$date": "2026-09-01T20:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-09-01T21:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-09-01T21:23:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 1.27,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 92,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "14789632",
+      "nome": "Inês Carvalho Neto",
+      "morada": {
+        "rua": "Avenida Dr. Leonardo Coimbra, 77",
+        "codigoPostal": "4610-105",
+        "localidade": "Felgueiras"
+      },
+      "nif": "248963257",
+      "email": "ines.neto@hotmail.com",
+      "telefone": "963258741",
+      "dataNascimento": {
+        "$date": "1999-06-03T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000008",
+      "marca": "Cube",
+      "modelo": "Hyde",
+      "tipo": "convencional",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo"
+    },
+    "dataLevantamento": {
+      "$date": "2026-09-03T19:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-09-03T20:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-09-03T21:24:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 1.65,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 93,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000001",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-09-10T11:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-09-10T12:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-09-10T12:48:00.000Z"
+    },
+    "estacaoDevolucao": "BP0201",
+    "preco": {
+      "valor": 1.3,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 94,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000014",
+      "marca": "Riese & Müller",
+      "modelo": "Charger4",
+      "tipo": "eletrica",
+      "anoFabrico": 2024,
+      "estadoConservacao": "novo",
+      "bateria": 48
+    },
+    "dataLevantamento": {
+      "$date": "2026-09-12T18:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-09-12T19:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-09-12T19:44:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 2.97,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 95,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "17852369",
+      "nome": "Gabriela Mendes",
+      "morada": {
+        "rua": "Rua da Escola, 56",
+        "codigoPostal": "4615-601",
+        "localidade": "Lixa"
+      },
+      "nif": "271458963",
+      "email": "gabriela.mendes@gmail.com",
+      "telefone": "938521476",
+      "dataNascimento": {
+        "$date": "2009-02-11T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000011",
+      "marca": "Specialized",
+      "modelo": "Turbo Vado 3.0",
+      "tipo": "eletrica",
+      "anoFabrico": 2022,
+      "estadoConservacao": "bom",
+      "bateria": 75
+    },
+    "dataLevantamento": {
+      "$date": "2026-09-15T11:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-09-15T12:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-09-15T12:05:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 1.67,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 96,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0401",
+      "nome": "Idães Centro",
+      "freguesia": "Idães"
+    },
+    "utilizador": {
+      "cc": "12587496",
+      "nome": "João Pedro Magalhães",
+      "morada": {
+        "rua": "Rua das Flores, 31",
+        "codigoPostal": "4615-655",
+        "localidade": "Lixa"
+      },
+      "nif": "224785196",
+      "email": "joao.magalhaes@gmail.com",
+      "telefone": "914785263",
+      "dataNascimento": {
+        "$date": "1988-04-16T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000017",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2020,
+      "estadoConservacao": "mau",
+      "bateria": 97
+    },
+    "dataLevantamento": {
+      "$date": "2026-09-19T10:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-09-19T14:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-09-19T14:44:00.000Z"
+    },
+    "estacaoDevolucao": "BP0401",
+    "preco": {
+      "valor": 8.97,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 97,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "12365478",
+      "nome": "Diogo Filipe Moreira",
+      "morada": {
+        "rua": "Rua Dr. Magalhães Lemos, 3",
+        "codigoPostal": "4615-628",
+        "localidade": "Lixa"
+      },
+      "nif": "219874563",
+      "email": "diogo.moreira@outlook.pt",
+      "telefone": "965478123",
+      "dataNascimento": {
+        "$date": "1985-01-30T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000015",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "razoavel",
+      "bateria": 63
+    },
+    "dataLevantamento": {
+      "$date": "2026-09-21T08:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-09-21T11:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-09-21T11:52:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 6.73,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 98,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13698521",
+      "nome": "Hugo Alexandre Sousa",
+      "morada": {
+        "rua": "Rua de São Jorge, 9",
+        "codigoPostal": "4610-210",
+        "localidade": "Felgueiras"
+      },
+      "nif": "236985214",
+      "email": "hugo.sousa@gmail.com",
+      "telefone": "916325874",
+      "dataNascimento": {
+        "$date": "1995-12-25T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000018",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2025,
+      "estadoConservacao": "novo",
+      "bateria": 91
+    },
+    "dataLevantamento": {
+      "$date": "2026-09-22T09:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-09-22T10:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-09-22T10:55:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 2.33,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 99,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "12365478",
+      "nome": "Diogo Filipe Moreira",
+      "morada": {
+        "rua": "Rua Dr. Magalhães Lemos, 3",
+        "codigoPostal": "4615-628",
+        "localidade": "Lixa"
+      },
+      "nif": "219874563",
+      "email": "diogo.moreira@outlook.pt",
+      "telefone": "965478123",
+      "dataNascimento": {
+        "$date": "1985-01-30T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000014",
+      "marca": "Riese & Müller",
+      "modelo": "Charger4",
+      "tipo": "eletrica",
+      "anoFabrico": 2024,
+      "estadoConservacao": "novo",
+      "bateria": 48
+    },
+    "dataLevantamento": {
+      "$date": "2026-09-26T08:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-09-26T12:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-09-26T12:23:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 8.27,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 100,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000013",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 100
+    },
+    "dataLevantamento": {
+      "$date": "2026-09-28T07:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-09-28T09:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-09-28T08:55:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 3.83,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 101,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "17852369",
+      "nome": "Gabriela Mendes",
+      "morada": {
+        "rua": "Rua da Escola, 56",
+        "codigoPostal": "4615-601",
+        "localidade": "Lixa"
+      },
+      "nif": "271458963",
+      "email": "gabriela.mendes@gmail.com",
+      "telefone": "938521476",
+      "dataNascimento": {
+        "$date": "2009-02-11T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000003",
+      "marca": "Trek",
+      "modelo": "FX 2",
+      "tipo": "convencional",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-10-03T07:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-10-03T10:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-10-03T10:51:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 3.1,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 102,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "15963247",
+      "nome": "Leonor Faria",
+      "morada": {
+        "rua": "Rua do Outeiro, 12",
+        "codigoPostal": "4610-650",
+        "localidade": "Pombeiro"
+      },
+      "nif": "259632147",
+      "email": "leonor.faria@gmail.com",
+      "telefone": "927418536",
+      "dataNascimento": {
+        "$date": "2003-08-27T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000003",
+      "marca": "Trek",
+      "modelo": "FX 2",
+      "tipo": "convencional",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-10-08T08:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-10-08T11:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-10-08T11:24:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 3.4,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 103,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "12587496",
+      "nome": "João Pedro Magalhães",
+      "morada": {
+        "rua": "Rua das Flores, 31",
+        "codigoPostal": "4615-655",
+        "localidade": "Lixa"
+      },
+      "nif": "224785196",
+      "email": "joao.magalhaes@gmail.com",
+      "telefone": "914785263",
+      "dataNascimento": {
+        "$date": "1988-04-16T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000012",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 99
+    },
+    "dataLevantamento": {
+      "$date": "2026-10-11T11:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-10-11T14:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-10-11T14:41:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 5.87,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 104,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "15874123",
+      "nome": "Carla Marisa Ribeiro",
+      "morada": {
+        "rua": "Rua do Mosteiro, 8",
+        "codigoPostal": "4610-640",
+        "localidade": "Pombeiro"
+      },
+      "nif": "257896412",
+      "email": "carla.ribeiro@gmail.com",
+      "telefone": "917896543",
+      "dataNascimento": {
+        "$date": "2001-11-02T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000002",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-10-22T11:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-10-22T15:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-10-22T15:23:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 3.63,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 105,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13698521",
+      "nome": "Hugo Alexandre Sousa",
+      "morada": {
+        "rua": "Rua de São Jorge, 9",
+        "codigoPostal": "4610-210",
+        "localidade": "Felgueiras"
+      },
+      "nif": "236985214",
+      "email": "hugo.sousa@gmail.com",
+      "telefone": "916325874",
+      "dataNascimento": {
+        "$date": "1995-12-25T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000018",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2025,
+      "estadoConservacao": "novo",
+      "bateria": 91
+    },
+    "dataLevantamento": {
+      "$date": "2026-10-23T10:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-10-23T13:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-10-23T13:32:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 6.07,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 106,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000017",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2020,
+      "estadoConservacao": "mau",
+      "bateria": 97
+    },
+    "dataLevantamento": {
+      "$date": "2026-10-28T16:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-10-28T17:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-10-28T17:37:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 2.23,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 107,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "15963247",
+      "nome": "Leonor Faria",
+      "morada": {
+        "rua": "Rua do Outeiro, 12",
+        "codigoPostal": "4610-650",
+        "localidade": "Pombeiro"
+      },
+      "nif": "259632147",
+      "email": "leonor.faria@gmail.com",
+      "telefone": "927418536",
+      "dataNascimento": {
+        "$date": "2003-08-27T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000016",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom",
+      "bateria": 88
+    },
+    "dataLevantamento": {
+      "$date": "2026-11-06T13:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-11-06T15:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-11-06T15:42:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 3.9,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 108,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000007",
+      "marca": "Cube",
+      "modelo": "Hyde",
+      "tipo": "convencional",
+      "anoFabrico": 2022,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-11-08T09:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-11-08T11:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-11-08T11:30:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 2.0,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 109,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "15963247",
+      "nome": "Leonor Faria",
+      "morada": {
+        "rua": "Rua do Outeiro, 12",
+        "codigoPostal": "4610-650",
+        "localidade": "Pombeiro"
+      },
+      "nif": "259632147",
+      "email": "leonor.faria@gmail.com",
+      "telefone": "927418536",
+      "dataNascimento": {
+        "$date": "2003-08-27T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000005",
+      "marca": "Giant",
+      "modelo": "Escape 3",
+      "tipo": "convencional",
+      "anoFabrico": 2018,
+      "estadoConservacao": "mau"
+    },
+    "dataLevantamento": {
+      "$date": "2026-11-13T15:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-11-13T19:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-11-13T19:23:00.000Z"
+    },
+    "estacaoDevolucao": "BP0101",
+    "preco": {
+      "valor": 4.13,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 110,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000001",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-11-14T20:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-11-14T22:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-11-14T22:02:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 1.28,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 111,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "15874123",
+      "nome": "Carla Marisa Ribeiro",
+      "morada": {
+        "rua": "Rua do Mosteiro, 8",
+        "codigoPostal": "4610-640",
+        "localidade": "Pombeiro"
+      },
+      "nif": "257896412",
+      "email": "carla.ribeiro@gmail.com",
+      "telefone": "917896543",
+      "dataNascimento": {
+        "$date": "2001-11-02T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000001",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-11-21T17:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-11-21T19:30:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-11-21T19:39:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 2.15,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 112,
+    "estado": "cancelado",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "12587496",
+      "nome": "João Pedro Magalhães",
+      "morada": {
+        "rua": "Rua das Flores, 31",
+        "codigoPostal": "4615-655",
+        "localidade": "Lixa"
+      },
+      "nif": "224785196",
+      "email": "joao.magalhaes@gmail.com",
+      "telefone": "914785263",
+      "dataNascimento": {
+        "$date": "1988-04-16T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000008",
+      "marca": "Cube",
+      "modelo": "Hyde",
+      "tipo": "convencional",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo"
+    },
+    "dataLevantamento": {
+      "$date": "2026-11-22T15:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-11-22T16:15:00.000Z"
+    },
+    "preco": {
+      "valor": 0.0,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 113,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "16547893",
+      "nome": "Eduarda Lopes Silva",
+      "morada": {
+        "rua": "Travessa da Igreja, 17",
+        "codigoPostal": "4610-305",
+        "localidade": "Idães"
+      },
+      "nif": "263147852",
+      "email": "eduarda.silva@gmail.com",
+      "telefone": "924785136",
+      "dataNascimento": {
+        "$date": "2004-05-19T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000002",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "razoavel"
+    },
+    "dataLevantamento": {
+      "$date": "2026-11-22T19:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-11-22T21:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-11-22T20:51:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 1.6,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 114,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0401",
+      "nome": "Idães Centro",
+      "freguesia": "Idães"
+    },
+    "utilizador": {
+      "cc": "17852369",
+      "nome": "Gabriela Mendes",
+      "morada": {
+        "rua": "Rua da Escola, 56",
+        "codigoPostal": "4615-601",
+        "localidade": "Lixa"
+      },
+      "nif": "271458963",
+      "email": "gabriela.mendes@gmail.com",
+      "telefone": "938521476",
+      "dataNascimento": {
+        "$date": "2009-02-11T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000015",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "razoavel",
+      "bateria": 63
+    },
+    "dataLevantamento": {
+      "$date": "2026-12-01T19:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-12-01T21:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-12-01T20:56:00.000Z"
+    },
+    "estacaoDevolucao": "BP0401",
+    "preco": {
+      "valor": 3.37,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 115,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000011",
+      "marca": "Specialized",
+      "modelo": "Turbo Vado 3.0",
+      "tipo": "eletrica",
+      "anoFabrico": 2022,
+      "estadoConservacao": "bom",
+      "bateria": 75
+    },
+    "dataLevantamento": {
+      "$date": "2026-12-02T18:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-12-02T19:45:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-12-02T19:49:00.000Z"
+    },
+    "estacaoDevolucao": "BP0301",
+    "preco": {
+      "valor": 2.13,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 116,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "17852369",
+      "nome": "Gabriela Mendes",
+      "morada": {
+        "rua": "Rua da Escola, 56",
+        "codigoPostal": "4615-601",
+        "localidade": "Lixa"
+      },
+      "nif": "271458963",
+      "email": "gabriela.mendes@gmail.com",
+      "telefone": "938521476",
+      "dataNascimento": {
+        "$date": "2009-02-11T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000012",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 99
+    },
+    "dataLevantamento": {
+      "$date": "2026-12-02T19:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-12-02T20:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-12-02T20:39:00.000Z"
+    },
+    "estacaoDevolucao": "BP0201",
+    "preco": {
+      "valor": 1.8,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 117,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13987412",
+      "nome": "Bruno Miguel Costa",
+      "morada": {
+        "rua": "Avenida da Liberdade, 120",
+        "codigoPostal": "4610-150",
+        "localidade": "Felgueiras"
+      },
+      "nif": "231478965",
+      "email": "bruno.costa@hotmail.com",
+      "telefone": "936547821",
+      "dataNascimento": {
+        "$date": "1990-07-22T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000001",
+      "marca": "Orbea",
+      "modelo": "Vector 20",
+      "tipo": "convencional",
+      "anoFabrico": 2019,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-12-03T08:45:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-12-03T09:15:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-12-03T09:33:00.000Z"
+    },
+    "estacaoDevolucao": "BP0102",
+    "preco": {
+      "valor": 0.8,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 118,
+    "estado": "concluido",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "14789632",
+      "nome": "Inês Carvalho Neto",
+      "morada": {
+        "rua": "Avenida Dr. Leonardo Coimbra, 77",
+        "codigoPostal": "4610-105",
+        "localidade": "Felgueiras"
+      },
+      "nif": "248963257",
+      "email": "ines.neto@hotmail.com",
+      "telefone": "963258741",
+      "dataNascimento": {
+        "$date": "1999-06-03T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000017",
+      "marca": "Giant",
+      "modelo": "Explore E+ 2",
+      "tipo": "eletrica",
+      "anoFabrico": 2020,
+      "estadoConservacao": "mau",
+      "bateria": 97
+    },
+    "dataLevantamento": {
+      "$date": "2026-12-03T15:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-12-03T17:00:00.000Z"
+    },
+    "dataDevolucaoEfetiva": {
+      "$date": "2026-12-03T17:19:00.000Z"
+    },
+    "estacaoDevolucao": "BP0302",
+    "preco": {
+      "valor": 3.63,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 119,
+    "estado": "ativo",
+    "estacao": {
+      "codigo": "BP0401",
+      "nome": "Idães Centro",
+      "freguesia": "Idães"
+    },
+    "utilizador": {
+      "cc": "11478523",
+      "nome": "Fernando José Teixeira",
+      "morada": {
+        "rua": "Rua da Estação, 210",
+        "codigoPostal": "4610-104",
+        "localidade": "Felgueiras"
+      },
+      "nif": "198745632",
+      "email": "fernando.teixeira@sapo.pt",
+      "telefone": "253914785",
+      "dataNascimento": {
+        "$date": "1972-09-08T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000005",
+      "marca": "Giant",
+      "modelo": "Escape 3",
+      "tipo": "convencional",
+      "anoFabrico": 2018,
+      "estadoConservacao": "mau"
+    },
+    "dataLevantamento": {
+      "$date": "2026-12-03T17:00:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-12-03T19:00:00.000Z"
+    },
+    "preco": {
+      "valor": 2.0,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 120,
+    "estado": "ativo",
+    "estacao": {
+      "codigo": "BP0301",
+      "nome": "Centro da Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "12365478",
+      "nome": "Diogo Filipe Moreira",
+      "morada": {
+        "rua": "Rua Dr. Magalhães Lemos, 3",
+        "codigoPostal": "4615-628",
+        "localidade": "Lixa"
+      },
+      "nif": "219874563",
+      "email": "diogo.moreira@outlook.pt",
+      "telefone": "965478123",
+      "dataNascimento": {
+        "$date": "1985-01-30T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000014",
+      "marca": "Riese & Müller",
+      "modelo": "Charger4",
+      "tipo": "eletrica",
+      "anoFabrico": 2024,
+      "estadoConservacao": "novo",
+      "bateria": 48
+    },
+    "dataLevantamento": {
+      "$date": "2026-12-04T07:50:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-12-04T10:50:00.000Z"
+    },
+    "preco": {
+      "valor": 6.0,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 121,
+    "estado": "ativo",
+    "estacao": {
+      "codigo": "BP0102",
+      "nome": "Parque da Cidade",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "14789632",
+      "nome": "Inês Carvalho Neto",
+      "morada": {
+        "rua": "Avenida Dr. Leonardo Coimbra, 77",
+        "codigoPostal": "4610-105",
+        "localidade": "Felgueiras"
+      },
+      "nif": "248963257",
+      "email": "ines.neto@hotmail.com",
+      "telefone": "963258741",
+      "dataNascimento": {
+        "$date": "1999-06-03T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000007",
+      "marca": "Cube",
+      "modelo": "Hyde",
+      "tipo": "convencional",
+      "anoFabrico": 2022,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-12-04T08:05:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-12-04T09:35:00.000Z"
+    },
+    "preco": {
+      "valor": 1.5,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 122,
+    "estado": "ativo",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "14582367",
+      "nome": "Ana Sofia Pereira",
+      "morada": {
+        "rua": "Rua de Santa Quitéria, 45",
+        "codigoPostal": "4610-116",
+        "localidade": "Felgueiras"
+      },
+      "nif": "245871236",
+      "email": "ana.pereira@gmail.com",
+      "telefone": "912345678",
+      "dataNascimento": {
+        "$date": "1998-03-14T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000010",
+      "marca": "Specialized",
+      "modelo": "Turbo Vado 3.0",
+      "tipo": "eletrica",
+      "anoFabrico": 2022,
+      "estadoConservacao": "bom",
+      "bateria": 50
+    },
+    "dataLevantamento": {
+      "$date": "2026-12-04T08:15:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-12-04T10:15:00.000Z"
+    },
+    "preco": {
+      "valor": 4.0,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 123,
+    "estado": "ativo",
+    "estacao": {
+      "codigo": "BP0201",
+      "nome": "Mosteiro de Pombeiro",
+      "freguesia": "Pombeiro"
+    },
+    "utilizador": {
+      "cc": "15963247",
+      "nome": "Leonor Faria",
+      "morada": {
+        "rua": "Rua do Outeiro, 12",
+        "codigoPostal": "4610-650",
+        "localidade": "Pombeiro"
+      },
+      "nif": "259632147",
+      "email": "leonor.faria@gmail.com",
+      "telefone": "927418536",
+      "dataNascimento": {
+        "$date": "2003-08-27T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000012",
+      "marca": "Cube",
+      "modelo": "Kathmandu Hybrid",
+      "tipo": "eletrica",
+      "anoFabrico": 2023,
+      "estadoConservacao": "novo",
+      "bateria": 99
+    },
+    "dataLevantamento": {
+      "$date": "2026-12-04T08:30:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-12-04T10:30:00.000Z"
+    },
+    "preco": {
+      "valor": 4.0,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 124,
+    "estado": "ativo",
+    "estacao": {
+      "codigo": "BP0101",
+      "nome": "Praça da República",
+      "freguesia": "Margaride"
+    },
+    "utilizador": {
+      "cc": "13698521",
+      "nome": "Hugo Alexandre Sousa",
+      "morada": {
+        "rua": "Rua de São Jorge, 9",
+        "codigoPostal": "4610-210",
+        "localidade": "Felgueiras"
+      },
+      "nif": "236985214",
+      "email": "hugo.sousa@gmail.com",
+      "telefone": "916325874",
+      "dataNascimento": {
+        "$date": "1995-12-25T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000003",
+      "marca": "Trek",
+      "modelo": "FX 2",
+      "tipo": "convencional",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom"
+    },
+    "dataLevantamento": {
+      "$date": "2026-12-04T08:40:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-12-04T09:40:00.000Z"
+    },
+    "preco": {
+      "valor": 1.0,
+      "moeda": "EUR"
+    }
+  },
+  {
+    "numero": 125,
+    "estado": "ativo",
+    "estacao": {
+      "codigo": "BP0302",
+      "nome": "Estação ESTG Lixa",
+      "freguesia": "Lixa"
+    },
+    "utilizador": {
+      "cc": "12587496",
+      "nome": "João Pedro Magalhães",
+      "morada": {
+        "rua": "Rua das Flores, 31",
+        "codigoPostal": "4615-655",
+        "localidade": "Lixa"
+      },
+      "nif": "224785196",
+      "email": "joao.magalhaes@gmail.com",
+      "telefone": "914785263",
+      "dataNascimento": {
+        "$date": "1988-04-16T00:00:00.000Z"
+      }
+    },
+    "bicicleta": {
+      "numeroSerie": "SN-000016",
+      "marca": "Orbea",
+      "modelo": "Optima E50",
+      "tipo": "eletrica",
+      "anoFabrico": 2021,
+      "estadoConservacao": "bom",
+      "bateria": 88
+    },
+    "dataLevantamento": {
+      "$date": "2026-12-04T08:55:00.000Z"
+    },
+    "dataDevolucaoPrevista": {
+      "$date": "2026-12-04T09:55:00.000Z"
+    },
+    "preco": {
+      "valor": 2.0,
+      "moeda": "EUR"
+    }
+  }
+]

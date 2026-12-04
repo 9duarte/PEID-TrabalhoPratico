@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  rede.xsd - Schema principal da rede de bicicletas partilhadas.
+  Os XML de exemplo devem ser validados contra ESTE ficheiro.
+
+  Junta os restantes ficheiros com xs:include (modularização - Aula 3) e
+  define as restrições de identidade que abrangem a rede inteira:
+    - cada utilizador só pode ter 1 aluguer ativo        (xs:unique)
+    - cada bicicleta só pode estar num aluguer ativo     (xs:unique)
+    - números de aluguer e códigos de estação únicos     (xs:key)
+    - a estação de devolução tem de existir na rede      (xs:keyref)
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <xs:include schemaLocation="tipos.xsd"/>
+  <xs:include schemaLocation="utilizador.xsd"/>
+  <xs:include schemaLocation="bicicleta.xsd"/>
+  <xs:include schemaLocation="aluguer.xsd"/>
+  <xs:include schemaLocation="estacao.xsd"/>
+
+  <xs:element name="rede">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Rede municipal de bicicletas partilhadas: exatamente 4 freguesias.</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="freguesia" type="freguesiaTipo" minOccurs="4" maxOccurs="4"/>
+      </xs:sequence>
+      <xs:attribute name="municipio" type="textoCurtoTipo" use="required"/>
+      <xs:attribute name="dataAtualizacao" type="xs:dateTime"/>
+    </xs:complexType>
+
+    <!-- Restrição pedida no enunciado: 1 aluguer ativo por utilizador -->
+    <xs:unique name="umAluguerAtivoPorUtilizador">
+      <xs:selector xpath=".//alugueresAtivos/aluguer"/>
+      <xs:field xpath="utilizador/@cc"/>
+    </xs:unique>
+
+    <!-- A mesma bicicleta não pode estar alugada duas vezes ao mesmo tempo -->
+    <xs:unique name="bicicletaUmAluguerAtivo">
+      <xs:selector xpath=".//alugueresAtivos/aluguer"/>
+      <xs:field xpath="bicicleta/@numeroSerie"/>
+    </xs:unique>
+
+    <xs:key name="chaveAluguer">
+      <xs:selector xpath=".//aluguer"/>
+      <xs:field xpath="@numero"/>
+    </xs:key>
+
+    <xs:key name="chaveEstacao">
+      <xs:selector xpath="freguesia/estacao"/>
+      <xs:field xpath="@codigo"/>
+    </xs:key>
+
+    <xs:unique name="freguesiaUnica">
+      <xs:selector xpath="freguesia"/>
+      <xs:field xpath="@codigo"/>
+    </xs:unique>
+
+    <xs:keyref name="estacaoDevolucaoExiste" refer="chaveEstacao">
+      <xs:selector xpath=".//historico/aluguer"/>
+      <xs:field xpath="estacaoDevolucao"/>
+    </xs:keyref>
+  </xs:element>
+
+</xs:schema>

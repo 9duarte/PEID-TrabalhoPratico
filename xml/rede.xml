@@ -1,0 +1,3365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Gerado por dados/gerar_dados.py - não editar à mão -->
+<rede xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="../xsd/rede.xsd"
+      municipio="Felgueiras" dataAtualizacao="2026-12-04T09:00:00">
+  <freguesia codigo="01" nome="Margaride">
+    <estacao codigo="BP0101">
+      <nome>Praça da República</nome>
+      <localizacao>Praça da República, Felgueiras</localizacao>
+      <capacidade>12</capacidade>
+      <alugueresAtivos>
+        <aluguer numero="122" estado="ativo">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000010">
+            <marca>Specialized</marca>
+            <modelo>Turbo Vado 3.0</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>50</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-12-04T08:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-12-04T10:15:00</dataDevolucaoPrevista>
+          <preco moeda="EUR">4.00</preco>
+        </aluguer>
+        <aluguer numero="124" estado="ativo">
+          <utilizador cc="13698521">
+            <nome>Hugo Alexandre Sousa</nome>
+            <morada>
+              <rua>Rua de São Jorge, 9</rua>
+              <codigoPostal>4610-210</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>236985214</nif>
+            <email>hugo.sousa@gmail.com</email>
+            <telefone>916325874</telefone>
+            <dataNascimento>1995-12-25</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000003">
+            <marca>Trek</marca>
+            <modelo>FX 2</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-12-04T08:40:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-12-04T09:40:00</dataDevolucaoPrevista>
+          <preco moeda="EUR">1.00</preco>
+        </aluguer>
+      </alugueresAtivos>
+      <historico>
+        <aluguer numero="2" estado="concluido">
+          <utilizador cc="15874123">
+            <nome>Carla Marisa Ribeiro</nome>
+            <morada>
+              <rua>Rua do Mosteiro, 8</rua>
+              <codigoPostal>4610-640</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>257896412</nif>
+            <email>carla.ribeiro@gmail.com</email>
+            <telefone>917896543</telefone>
+            <dataNascimento>2001-11-02</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000018">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>91</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-01-04T10:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-01-04T13:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-01-04T13:19:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">6.63</preco>
+        </aluguer>
+        <aluguer numero="3" estado="concluido">
+          <utilizador cc="14789632">
+            <nome>Inês Carvalho Neto</nome>
+            <morada>
+              <rua>Avenida Dr. Leonardo Coimbra, 77</rua>
+              <codigoPostal>4610-105</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>248963257</nif>
+            <email>ines.neto@hotmail.com</email>
+            <telefone>963258741</telefone>
+            <dataNascimento>1999-06-03</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000009">
+            <marca>Btwin</marca>
+            <modelo>Riverside 500</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2017</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-01-07T07:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-01-07T09:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-01-07T08:56:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">1.43</preco>
+        </aluguer>
+        <aluguer numero="6" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000018">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>91</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-01-20T17:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-01-20T18:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-01-20T18:05:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">2.17</preco>
+        </aluguer>
+        <aluguer numero="9" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000001">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-02-12T10:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-02-12T12:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-02-12T12:31:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">1.77</preco>
+        </aluguer>
+        <aluguer numero="12" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000013">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>100</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-03-08T20:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-03-08T22:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-03-08T22:31:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0201</estacaoDevolucao>
+          <preco moeda="EUR">4.03</preco>
+        </aluguer>
+        <aluguer numero="18" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000003">
+            <marca>Trek</marca>
+            <modelo>FX 2</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-03-26T10:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-03-26T11:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-03-26T11:35:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">0.83</preco>
+        </aluguer>
+        <aluguer numero="20" estado="concluido">
+          <utilizador cc="11236547">
+            <nome>Manuel António Pinto</nome>
+            <morada>
+              <rua>Rua Central, 5</rua>
+              <codigoPostal>4610-310</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>187452369</nif>
+            <email>manuel.pinto@sapo.pt</email>
+            <telefone>255321478</telefone>
+            <dataNascimento>1965-10-09</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000013">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>100</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-04-01T15:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-04-01T15:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-04-01T15:49:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">1.63</preco>
+        </aluguer>
+        <aluguer numero="23" estado="concluido">
+          <utilizador cc="15874123">
+            <nome>Carla Marisa Ribeiro</nome>
+            <morada>
+              <rua>Rua do Mosteiro, 8</rua>
+              <codigoPostal>4610-640</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>257896412</nif>
+            <email>carla.ribeiro@gmail.com</email>
+            <telefone>917896543</telefone>
+            <dataNascimento>2001-11-02</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000001">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-04-20T08:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-04-20T12:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-04-20T12:15:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">4.25</preco>
+        </aluguer>
+        <aluguer numero="26" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000010">
+            <marca>Specialized</marca>
+            <modelo>Turbo Vado 3.0</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>50</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-04-24T14:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-04-24T14:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-04-24T14:44:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">0.97</preco>
+        </aluguer>
+        <aluguer numero="33" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000005">
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2018</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-05-14T11:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-05-14T13:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-05-14T12:35:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">1.58</preco>
+        </aluguer>
+        <aluguer numero="37" estado="concluido">
+          <utilizador cc="12365478">
+            <nome>Diogo Filipe Moreira</nome>
+            <morada>
+              <rua>Rua Dr. Magalhães Lemos, 3</rua>
+              <codigoPostal>4615-628</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>219874563</nif>
+            <email>diogo.moreira@outlook.pt</email>
+            <telefone>965478123</telefone>
+            <dataNascimento>1985-01-30</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000015">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+            <bateria>63</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-05-29T18:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-05-29T19:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-05-29T20:04:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0201</estacaoDevolucao>
+          <preco moeda="EUR">2.63</preco>
+        </aluguer>
+        <aluguer numero="42" estado="concluido">
+          <utilizador cc="12587496">
+            <nome>João Pedro Magalhães</nome>
+            <morada>
+              <rua>Rua das Flores, 31</rua>
+              <codigoPostal>4615-655</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>224785196</nif>
+            <email>joao.magalhaes@gmail.com</email>
+            <telefone>914785263</telefone>
+            <dataNascimento>1988-04-16</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000018">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>91</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-06-14T08:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-06-14T10:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-06-14T09:58:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">3.93</preco>
+        </aluguer>
+        <aluguer numero="50" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000001">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-07-03T11:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-03T13:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-03T13:37:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">2.12</preco>
+        </aluguer>
+        <aluguer numero="58" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000003">
+            <marca>Trek</marca>
+            <modelo>FX 2</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-07-14T16:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-14T19:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-14T19:30:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">3.00</preco>
+        </aluguer>
+        <aluguer numero="60" estado="concluido">
+          <utilizador cc="11478523">
+            <nome>Fernando José Teixeira</nome>
+            <morada>
+              <rua>Rua da Estação, 210</rua>
+              <codigoPostal>4610-104</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>198745632</nif>
+            <email>fernando.teixeira@sapo.pt</email>
+            <telefone>253914785</telefone>
+            <dataNascimento>1972-09-08</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000002">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-07-16T15:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-16T18:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-16T17:52:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">2.87</preco>
+        </aluguer>
+        <aluguer numero="64" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000014">
+            <marca>Riese &amp; Müller</marca>
+            <modelo>Charger4</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>48</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-07-23T15:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-23T15:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-23T16:25:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">2.33</preco>
+        </aluguer>
+        <aluguer numero="65" estado="concluido">
+          <utilizador cc="12365478">
+            <nome>Diogo Filipe Moreira</nome>
+            <morada>
+              <rua>Rua Dr. Magalhães Lemos, 3</rua>
+              <codigoPostal>4615-628</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>219874563</nif>
+            <email>diogo.moreira@outlook.pt</email>
+            <telefone>965478123</telefone>
+            <dataNascimento>1985-01-30</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000017">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+            <bateria>97</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-07-23T18:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-23T19:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-23T19:16:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">1.53</preco>
+        </aluguer>
+        <aluguer numero="72" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000012">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>99</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-08-04T09:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-04T12:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-04T12:13:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">6.43</preco>
+        </aluguer>
+        <aluguer numero="77" estado="concluido">
+          <utilizador cc="17852369">
+            <nome>Gabriela Mendes</nome>
+            <morada>
+              <rua>Rua da Escola, 56</rua>
+              <codigoPostal>4615-601</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>271458963</nif>
+            <email>gabriela.mendes@gmail.com</email>
+            <telefone>938521476</telefone>
+            <dataNascimento>2009-02-11</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000013">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>100</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-08-11T09:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-11T10:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-11T10:53:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">2.27</preco>
+        </aluguer>
+        <aluguer numero="84" estado="concluido">
+          <utilizador cc="11236547">
+            <nome>Manuel António Pinto</nome>
+            <morada>
+              <rua>Rua Central, 5</rua>
+              <codigoPostal>4610-310</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>187452369</nif>
+            <email>manuel.pinto@sapo.pt</email>
+            <telefone>255321478</telefone>
+            <dataNascimento>1965-10-09</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000008">
+            <marca>Cube</marca>
+            <modelo>Hyde</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-08-18T19:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-18T21:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-18T20:56:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">1.93</preco>
+        </aluguer>
+        <aluguer numero="86" estado="concluido">
+          <utilizador cc="12365478">
+            <nome>Diogo Filipe Moreira</nome>
+            <morada>
+              <rua>Rua Dr. Magalhães Lemos, 3</rua>
+              <codigoPostal>4615-628</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>219874563</nif>
+            <email>diogo.moreira@outlook.pt</email>
+            <telefone>965478123</telefone>
+            <dataNascimento>1985-01-30</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000016">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>88</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-08-20T14:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-20T16:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-20T17:23:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">5.27</preco>
+        </aluguer>
+        <aluguer numero="87" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000018">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>91</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-08-22T19:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-22T20:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-22T21:09:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">3.80</preco>
+        </aluguer>
+        <aluguer numero="92" estado="concluido">
+          <utilizador cc="14789632">
+            <nome>Inês Carvalho Neto</nome>
+            <morada>
+              <rua>Avenida Dr. Leonardo Coimbra, 77</rua>
+              <codigoPostal>4610-105</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>248963257</nif>
+            <email>ines.neto@hotmail.com</email>
+            <telefone>963258741</telefone>
+            <dataNascimento>1999-06-03</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000008">
+            <marca>Cube</marca>
+            <modelo>Hyde</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-09-03T19:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-09-03T20:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-09-03T21:24:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">1.65</preco>
+        </aluguer>
+        <aluguer numero="94" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000014">
+            <marca>Riese &amp; Müller</marca>
+            <modelo>Charger4</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>48</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-09-12T18:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-09-12T19:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-09-12T19:44:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">2.97</preco>
+        </aluguer>
+        <aluguer numero="95" estado="concluido">
+          <utilizador cc="17852369">
+            <nome>Gabriela Mendes</nome>
+            <morada>
+              <rua>Rua da Escola, 56</rua>
+              <codigoPostal>4615-601</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>271458963</nif>
+            <email>gabriela.mendes@gmail.com</email>
+            <telefone>938521476</telefone>
+            <dataNascimento>2009-02-11</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000011">
+            <marca>Specialized</marca>
+            <modelo>Turbo Vado 3.0</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>75</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-09-15T11:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-09-15T12:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-09-15T12:05:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">1.67</preco>
+        </aluguer>
+        <aluguer numero="100" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000013">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>100</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-09-28T07:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-09-28T09:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-09-28T08:55:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">3.83</preco>
+        </aluguer>
+        <aluguer numero="109" estado="concluido">
+          <utilizador cc="15963247">
+            <nome>Leonor Faria</nome>
+            <morada>
+              <rua>Rua do Outeiro, 12</rua>
+              <codigoPostal>4610-650</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>259632147</nif>
+            <email>leonor.faria@gmail.com</email>
+            <telefone>927418536</telefone>
+            <dataNascimento>2003-08-27</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000005">
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2018</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-11-13T15:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-11-13T19:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-11-13T19:23:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">4.13</preco>
+        </aluguer>
+      </historico>
+    </estacao>
+    <estacao codigo="BP0102">
+      <nome>Parque da Cidade</nome>
+      <localizacao>Avenida Dr. Leonardo Coimbra, Felgueiras</localizacao>
+      <capacidade>10</capacidade>
+      <alugueresAtivos>
+        <aluguer numero="121" estado="ativo">
+          <utilizador cc="14789632">
+            <nome>Inês Carvalho Neto</nome>
+            <morada>
+              <rua>Avenida Dr. Leonardo Coimbra, 77</rua>
+              <codigoPostal>4610-105</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>248963257</nif>
+            <email>ines.neto@hotmail.com</email>
+            <telefone>963258741</telefone>
+            <dataNascimento>1999-06-03</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000007">
+            <marca>Cube</marca>
+            <modelo>Hyde</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-12-04T08:05:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-12-04T09:35:00</dataDevolucaoPrevista>
+          <preco moeda="EUR">1.50</preco>
+        </aluguer>
+      </alugueresAtivos>
+      <historico>
+        <aluguer numero="5" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000016">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>88</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-01-18T11:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-01-18T15:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-01-18T15:22:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">7.73</preco>
+        </aluguer>
+        <aluguer numero="7" estado="concluido">
+          <utilizador cc="17852369">
+            <nome>Gabriela Mendes</nome>
+            <morada>
+              <rua>Rua da Escola, 56</rua>
+              <codigoPostal>4615-601</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>271458963</nif>
+            <email>gabriela.mendes@gmail.com</email>
+            <telefone>938521476</telefone>
+            <dataNascimento>2009-02-11</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000015">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+            <bateria>63</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-02-02T08:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-02-02T11:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-02-02T11:22:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">5.23</preco>
+        </aluguer>
+        <aluguer numero="15" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000004">
+            <marca>Trek</marca>
+            <modelo>FX 2</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-03-20T10:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-03-20T14:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-03-20T14:23:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">4.13</preco>
+        </aluguer>
+        <aluguer numero="17" estado="concluido">
+          <utilizador cc="13698521">
+            <nome>Hugo Alexandre Sousa</nome>
+            <morada>
+              <rua>Rua de São Jorge, 9</rua>
+              <codigoPostal>4610-210</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>236985214</nif>
+            <email>hugo.sousa@gmail.com</email>
+            <telefone>916325874</telefone>
+            <dataNascimento>1995-12-25</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000016">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>88</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-03-22T14:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-03-22T14:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-03-22T14:25:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">0.50</preco>
+        </aluguer>
+        <aluguer numero="19" estado="concluido">
+          <utilizador cc="13698521">
+            <nome>Hugo Alexandre Sousa</nome>
+            <morada>
+              <rua>Rua de São Jorge, 9</rua>
+              <codigoPostal>4610-210</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>236985214</nif>
+            <email>hugo.sousa@gmail.com</email>
+            <telefone>916325874</telefone>
+            <dataNascimento>1995-12-25</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000016">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>88</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-03-31T20:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-03-31T21:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-03-31T22:04:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">3.13</preco>
+        </aluguer>
+        <aluguer numero="35" estado="concluido">
+          <utilizador cc="15874123">
+            <nome>Carla Marisa Ribeiro</nome>
+            <morada>
+              <rua>Rua do Mosteiro, 8</rua>
+              <codigoPostal>4610-640</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>257896412</nif>
+            <email>carla.ribeiro@gmail.com</email>
+            <telefone>917896543</telefone>
+            <dataNascimento>2001-11-02</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000001">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-05-24T19:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-05-24T22:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-05-24T22:00:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">3.00</preco>
+        </aluguer>
+        <aluguer numero="38" estado="concluido">
+          <utilizador cc="11236547">
+            <nome>Manuel António Pinto</nome>
+            <morada>
+              <rua>Rua Central, 5</rua>
+              <codigoPostal>4610-310</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>187452369</nif>
+            <email>manuel.pinto@sapo.pt</email>
+            <telefone>255321478</telefone>
+            <dataNascimento>1965-10-09</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000003">
+            <marca>Trek</marca>
+            <modelo>FX 2</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-05-30T12:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-05-30T16:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-05-30T16:57:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">4.20</preco>
+        </aluguer>
+        <aluguer numero="39" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000006">
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-06-03T11:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-06-03T11:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-06-03T11:59:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">0.73</preco>
+        </aluguer>
+        <aluguer numero="44" estado="concluido">
+          <utilizador cc="12365478">
+            <nome>Diogo Filipe Moreira</nome>
+            <morada>
+              <rua>Rua Dr. Magalhães Lemos, 3</rua>
+              <codigoPostal>4615-628</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>219874563</nif>
+            <email>diogo.moreira@outlook.pt</email>
+            <telefone>965478123</telefone>
+            <dataNascimento>1985-01-30</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000006">
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-06-17T20:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-06-17T22:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-06-17T22:19:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">1.82</preco>
+        </aluguer>
+        <aluguer numero="45" estado="concluido">
+          <utilizador cc="15963247">
+            <nome>Leonor Faria</nome>
+            <morada>
+              <rua>Rua do Outeiro, 12</rua>
+              <codigoPostal>4610-650</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>259632147</nif>
+            <email>leonor.faria@gmail.com</email>
+            <telefone>927418536</telefone>
+            <dataNascimento>2003-08-27</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000007">
+            <marca>Cube</marca>
+            <modelo>Hyde</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-06-21T17:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-06-21T20:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-06-21T19:50:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">2.83</preco>
+        </aluguer>
+        <aluguer numero="46" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000005">
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2018</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-06-26T16:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-06-26T18:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-06-26T18:35:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">1.83</preco>
+        </aluguer>
+        <aluguer numero="47" estado="concluido">
+          <utilizador cc="15963247">
+            <nome>Leonor Faria</nome>
+            <morada>
+              <rua>Rua do Outeiro, 12</rua>
+              <codigoPostal>4610-650</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>259632147</nif>
+            <email>leonor.faria@gmail.com</email>
+            <telefone>927418536</telefone>
+            <dataNascimento>2003-08-27</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000006">
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-06-26T20:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-06-26T21:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-06-26T21:47:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">1.53</preco>
+        </aluguer>
+        <aluguer numero="54" estado="concluido">
+          <utilizador cc="13698521">
+            <nome>Hugo Alexandre Sousa</nome>
+            <morada>
+              <rua>Rua de São Jorge, 9</rua>
+              <codigoPostal>4610-210</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>236985214</nif>
+            <email>hugo.sousa@gmail.com</email>
+            <telefone>916325874</telefone>
+            <dataNascimento>1995-12-25</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000016">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>88</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-07-08T20:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-09T00:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-09T00:07:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">8.23</preco>
+        </aluguer>
+        <aluguer numero="59" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000017">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+            <bateria>97</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-07-15T17:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-15T18:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-15T17:57:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">0.50</preco>
+        </aluguer>
+        <aluguer numero="66" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000017">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+            <bateria>97</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-07-25T11:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-25T14:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-25T14:10:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">6.33</preco>
+        </aluguer>
+        <aluguer numero="67" estado="concluido">
+          <utilizador cc="17852369">
+            <nome>Gabriela Mendes</nome>
+            <morada>
+              <rua>Rua da Escola, 56</rua>
+              <codigoPostal>4615-601</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>271458963</nif>
+            <email>gabriela.mendes@gmail.com</email>
+            <telefone>938521476</telefone>
+            <dataNascimento>2009-02-11</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000004">
+            <marca>Trek</marca>
+            <modelo>FX 2</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-07-26T10:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-26T10:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-26T10:58:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">0.97</preco>
+        </aluguer>
+        <aluguer numero="75" estado="concluido">
+          <utilizador cc="17852369">
+            <nome>Gabriela Mendes</nome>
+            <morada>
+              <rua>Rua da Escola, 56</rua>
+              <codigoPostal>4615-601</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>271458963</nif>
+            <email>gabriela.mendes@gmail.com</email>
+            <telefone>938521476</telefone>
+            <dataNascimento>2009-02-11</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000011">
+            <marca>Specialized</marca>
+            <modelo>Turbo Vado 3.0</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>75</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-08-06T10:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-06T12:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-06T12:11:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">3.87</preco>
+        </aluguer>
+        <aluguer numero="76" estado="concluido">
+          <utilizador cc="14789632">
+            <nome>Inês Carvalho Neto</nome>
+            <morada>
+              <rua>Avenida Dr. Leonardo Coimbra, 77</rua>
+              <codigoPostal>4610-105</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>248963257</nif>
+            <email>ines.neto@hotmail.com</email>
+            <telefone>963258741</telefone>
+            <dataNascimento>1999-06-03</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000007">
+            <marca>Cube</marca>
+            <modelo>Hyde</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-08-10T15:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-10T17:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-10T16:51:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">1.10</preco>
+        </aluguer>
+        <aluguer numero="78" estado="concluido">
+          <utilizador cc="15874123">
+            <nome>Carla Marisa Ribeiro</nome>
+            <morada>
+              <rua>Rua do Mosteiro, 8</rua>
+              <codigoPostal>4610-640</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>257896412</nif>
+            <email>carla.ribeiro@gmail.com</email>
+            <telefone>917896543</telefone>
+            <dataNascimento>2001-11-02</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000016">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>88</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-08-11T12:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-11T14:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-11T13:39:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">2.30</preco>
+        </aluguer>
+        <aluguer numero="80" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000012">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>99</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-08-12T14:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-12T18:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-12T19:04:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">8.63</preco>
+        </aluguer>
+        <aluguer numero="81" estado="concluido">
+          <utilizador cc="11478523">
+            <nome>Fernando José Teixeira</nome>
+            <morada>
+              <rua>Rua da Estação, 210</rua>
+              <codigoPostal>4610-104</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>198745632</nif>
+            <email>fernando.teixeira@sapo.pt</email>
+            <telefone>253914785</telefone>
+            <dataNascimento>1972-09-08</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000012">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>99</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-08-14T08:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-14T12:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-14T12:26:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">7.37</preco>
+        </aluguer>
+        <aluguer numero="89" estado="concluido">
+          <utilizador cc="13698521">
+            <nome>Hugo Alexandre Sousa</nome>
+            <morada>
+              <rua>Rua de São Jorge, 9</rua>
+              <codigoPostal>4610-210</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>236985214</nif>
+            <email>hugo.sousa@gmail.com</email>
+            <telefone>916325874</telefone>
+            <dataNascimento>1995-12-25</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000014">
+            <marca>Riese &amp; Müller</marca>
+            <modelo>Charger4</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>48</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-08-31T17:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-31T20:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-31T20:23:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">6.77</preco>
+        </aluguer>
+        <aluguer numero="91" estado="concluido">
+          <utilizador cc="15963247">
+            <nome>Leonor Faria</nome>
+            <morada>
+              <rua>Rua do Outeiro, 12</rua>
+              <codigoPostal>4610-650</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>259632147</nif>
+            <email>leonor.faria@gmail.com</email>
+            <telefone>927418536</telefone>
+            <dataNascimento>2003-08-27</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000018">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>91</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-09-01T20:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-09-01T21:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-09-01T21:23:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">1.27</preco>
+        </aluguer>
+        <aluguer numero="98" estado="concluido">
+          <utilizador cc="13698521">
+            <nome>Hugo Alexandre Sousa</nome>
+            <morada>
+              <rua>Rua de São Jorge, 9</rua>
+              <codigoPostal>4610-210</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>236985214</nif>
+            <email>hugo.sousa@gmail.com</email>
+            <telefone>916325874</telefone>
+            <dataNascimento>1995-12-25</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000018">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>91</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-09-22T09:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-09-22T10:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-09-22T10:55:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">2.33</preco>
+        </aluguer>
+        <aluguer numero="105" estado="concluido">
+          <utilizador cc="13698521">
+            <nome>Hugo Alexandre Sousa</nome>
+            <morada>
+              <rua>Rua de São Jorge, 9</rua>
+              <codigoPostal>4610-210</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>236985214</nif>
+            <email>hugo.sousa@gmail.com</email>
+            <telefone>916325874</telefone>
+            <dataNascimento>1995-12-25</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000018">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>91</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-10-23T10:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-10-23T13:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-10-23T13:32:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">6.07</preco>
+        </aluguer>
+        <aluguer numero="111" estado="concluido">
+          <utilizador cc="15874123">
+            <nome>Carla Marisa Ribeiro</nome>
+            <morada>
+              <rua>Rua do Mosteiro, 8</rua>
+              <codigoPostal>4610-640</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>257896412</nif>
+            <email>carla.ribeiro@gmail.com</email>
+            <telefone>917896543</telefone>
+            <dataNascimento>2001-11-02</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000001">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-11-21T17:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-11-21T19:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-11-21T19:39:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">2.15</preco>
+        </aluguer>
+        <aluguer numero="117" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000001">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-12-03T08:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-12-03T09:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-12-03T09:33:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">0.80</preco>
+        </aluguer>
+      </historico>
+    </estacao>
+  </freguesia>
+  <freguesia codigo="02" nome="Pombeiro">
+    <estacao codigo="BP0201">
+      <nome>Mosteiro de Pombeiro</nome>
+      <localizacao>Largo do Mosteiro, Pombeiro</localizacao>
+      <capacidade>8</capacidade>
+      <alugueresAtivos>
+        <aluguer numero="123" estado="ativo">
+          <utilizador cc="15963247">
+            <nome>Leonor Faria</nome>
+            <morada>
+              <rua>Rua do Outeiro, 12</rua>
+              <codigoPostal>4610-650</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>259632147</nif>
+            <email>leonor.faria@gmail.com</email>
+            <telefone>927418536</telefone>
+            <dataNascimento>2003-08-27</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000012">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>99</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-12-04T08:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-12-04T10:30:00</dataDevolucaoPrevista>
+          <preco moeda="EUR">4.00</preco>
+        </aluguer>
+      </alugueresAtivos>
+      <historico>
+        <aluguer numero="1" estado="concluido">
+          <utilizador cc="11236547">
+            <nome>Manuel António Pinto</nome>
+            <morada>
+              <rua>Rua Central, 5</rua>
+              <codigoPostal>4610-310</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>187452369</nif>
+            <email>manuel.pinto@sapo.pt</email>
+            <telefone>255321478</telefone>
+            <dataNascimento>1965-10-09</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000017">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+            <bateria>97</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-01-03T18:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-01-03T19:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-01-03T19:50:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">3.17</preco>
+        </aluguer>
+        <aluguer numero="13" estado="concluido">
+          <utilizador cc="13698521">
+            <nome>Hugo Alexandre Sousa</nome>
+            <morada>
+              <rua>Rua de São Jorge, 9</rua>
+              <codigoPostal>4610-210</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>236985214</nif>
+            <email>hugo.sousa@gmail.com</email>
+            <telefone>916325874</telefone>
+            <dataNascimento>1995-12-25</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000002">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-03-13T17:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-03-13T20:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-03-13T20:58:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0102</estacaoDevolucao>
+          <preco moeda="EUR">3.22</preco>
+        </aluguer>
+        <aluguer numero="25" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000017">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+            <bateria>97</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-04-23T12:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-04-23T16:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-04-23T16:57:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0201</estacaoDevolucao>
+          <preco moeda="EUR">8.40</preco>
+        </aluguer>
+        <aluguer numero="27" estado="concluido">
+          <utilizador cc="12587496">
+            <nome>João Pedro Magalhães</nome>
+            <morada>
+              <rua>Rua das Flores, 31</rua>
+              <codigoPostal>4615-655</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>224785196</nif>
+            <email>joao.magalhaes@gmail.com</email>
+            <telefone>914785263</telefone>
+            <dataNascimento>1988-04-16</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000002">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-04-27T17:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-04-27T18:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-04-27T19:04:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">2.07</preco>
+        </aluguer>
+        <aluguer numero="28" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000009">
+            <marca>Btwin</marca>
+            <modelo>Riverside 500</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2017</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-05-01T08:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-05-01T09:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-05-01T08:59:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">0.50</preco>
+        </aluguer>
+        <aluguer numero="30" estado="concluido">
+          <utilizador cc="15874123">
+            <nome>Carla Marisa Ribeiro</nome>
+            <morada>
+              <rua>Rua do Mosteiro, 8</rua>
+              <codigoPostal>4610-640</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>257896412</nif>
+            <email>carla.ribeiro@gmail.com</email>
+            <telefone>917896543</telefone>
+            <dataNascimento>2001-11-02</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000001">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-05-10T16:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-05-10T17:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-05-10T17:42:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">1.45</preco>
+        </aluguer>
+        <aluguer numero="51" estado="concluido">
+          <utilizador cc="12365478">
+            <nome>Diogo Filipe Moreira</nome>
+            <morada>
+              <rua>Rua Dr. Magalhães Lemos, 3</rua>
+              <codigoPostal>4615-628</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>219874563</nif>
+            <email>diogo.moreira@outlook.pt</email>
+            <telefone>965478123</telefone>
+            <dataNascimento>1985-01-30</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000014">
+            <marca>Riese &amp; Müller</marca>
+            <modelo>Charger4</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>48</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-07-04T13:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-04T16:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-04T17:21:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0201</estacaoDevolucao>
+          <preco moeda="EUR">7.20</preco>
+        </aluguer>
+        <aluguer numero="63" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000018">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>91</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-07-21T15:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-21T18:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-21T18:53:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0201</estacaoDevolucao>
+          <preco moeda="EUR">6.27</preco>
+        </aluguer>
+        <aluguer numero="83" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000005">
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2018</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-08-18T16:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-18T20:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-18T19:57:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">3.70</preco>
+        </aluguer>
+        <aluguer numero="85" estado="concluido">
+          <utilizador cc="17852369">
+            <nome>Gabriela Mendes</nome>
+            <morada>
+              <rua>Rua da Escola, 56</rua>
+              <codigoPostal>4615-601</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>271458963</nif>
+            <email>gabriela.mendes@gmail.com</email>
+            <telefone>938521476</telefone>
+            <dataNascimento>2009-02-11</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000018">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>91</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-08-18T19:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-18T20:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-18T20:23:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0201</estacaoDevolucao>
+          <preco moeda="EUR">2.27</preco>
+        </aluguer>
+        <aluguer numero="90" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000010">
+            <marca>Specialized</marca>
+            <modelo>Turbo Vado 3.0</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>50</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-09-01T12:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-09-01T15:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-09-01T15:26:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0201</estacaoDevolucao>
+          <preco moeda="EUR">5.37</preco>
+        </aluguer>
+        <aluguer numero="93" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000001">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-09-10T11:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-09-10T12:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-09-10T12:48:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0201</estacaoDevolucao>
+          <preco moeda="EUR">1.30</preco>
+        </aluguer>
+        <aluguer numero="103" estado="concluido">
+          <utilizador cc="12587496">
+            <nome>João Pedro Magalhães</nome>
+            <morada>
+              <rua>Rua das Flores, 31</rua>
+              <codigoPostal>4615-655</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>224785196</nif>
+            <email>joao.magalhaes@gmail.com</email>
+            <telefone>914785263</telefone>
+            <dataNascimento>1988-04-16</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000012">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>99</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-10-11T11:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-10-11T14:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-10-11T14:41:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0101</estacaoDevolucao>
+          <preco moeda="EUR">5.87</preco>
+        </aluguer>
+        <aluguer numero="116" estado="concluido">
+          <utilizador cc="17852369">
+            <nome>Gabriela Mendes</nome>
+            <morada>
+              <rua>Rua da Escola, 56</rua>
+              <codigoPostal>4615-601</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>271458963</nif>
+            <email>gabriela.mendes@gmail.com</email>
+            <telefone>938521476</telefone>
+            <dataNascimento>2009-02-11</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000012">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>99</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-12-02T19:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-12-02T20:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-12-02T20:39:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0201</estacaoDevolucao>
+          <preco moeda="EUR">1.80</preco>
+        </aluguer>
+      </historico>
+    </estacao>
+  </freguesia>
+  <freguesia codigo="03" nome="Lixa">
+    <estacao codigo="BP0301">
+      <nome>Centro da Lixa</nome>
+      <localizacao>Praça Dr. Teixeira de Vasconcelos, Lixa</localizacao>
+      <capacidade>10</capacidade>
+      <alugueresAtivos>
+        <aluguer numero="120" estado="ativo">
+          <utilizador cc="12365478">
+            <nome>Diogo Filipe Moreira</nome>
+            <morada>
+              <rua>Rua Dr. Magalhães Lemos, 3</rua>
+              <codigoPostal>4615-628</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>219874563</nif>
+            <email>diogo.moreira@outlook.pt</email>
+            <telefone>965478123</telefone>
+            <dataNascimento>1985-01-30</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000014">
+            <marca>Riese &amp; Müller</marca>
+            <modelo>Charger4</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>48</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-12-04T07:50:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-12-04T10:50:00</dataDevolucaoPrevista>
+          <preco moeda="EUR">6.00</preco>
+        </aluguer>
+      </alugueresAtivos>
+      <historico>
+        <aluguer numero="10" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000001">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-02-12T15:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-02-12T18:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-02-12T18:44:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">3.23</preco>
+        </aluguer>
+        <aluguer numero="11" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000012">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>99</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-02-17T15:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-02-17T16:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-02-17T16:27:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">1.90</preco>
+        </aluguer>
+        <aluguer numero="14" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000007">
+            <marca>Cube</marca>
+            <modelo>Hyde</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-03-16T19:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-03-16T21:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-03-16T21:26:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">1.93</preco>
+        </aluguer>
+        <aluguer numero="16" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000012">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>99</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-03-21T18:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-03-21T20:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-03-21T20:56:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">4.87</preco>
+        </aluguer>
+        <aluguer numero="24" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000007">
+            <marca>Cube</marca>
+            <modelo>Hyde</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-04-21T15:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-04-21T17:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-04-21T16:37:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">1.62</preco>
+        </aluguer>
+        <aluguer numero="36" estado="concluido">
+          <utilizador cc="12365478">
+            <nome>Diogo Filipe Moreira</nome>
+            <morada>
+              <rua>Rua Dr. Magalhães Lemos, 3</rua>
+              <codigoPostal>4615-628</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>219874563</nif>
+            <email>diogo.moreira@outlook.pt</email>
+            <telefone>965478123</telefone>
+            <dataNascimento>1985-01-30</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000018">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>91</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-05-28T10:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-05-28T12:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-05-28T12:44:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">4.47</preco>
+        </aluguer>
+        <aluguer numero="40" estado="concluido">
+          <utilizador cc="14789632">
+            <nome>Inês Carvalho Neto</nome>
+            <morada>
+              <rua>Avenida Dr. Leonardo Coimbra, 77</rua>
+              <codigoPostal>4610-105</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>248963257</nif>
+            <email>ines.neto@hotmail.com</email>
+            <telefone>963258741</telefone>
+            <dataNascimento>1999-06-03</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000006">
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-06-04T17:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-06-04T21:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-06-04T21:39:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">4.65</preco>
+        </aluguer>
+        <aluguer numero="49" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000016">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>88</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-06-27T20:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-06-27T21:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-06-27T21:44:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">2.97</preco>
+        </aluguer>
+        <aluguer numero="52" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000005">
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2018</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-07-05T16:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-05T19:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-05T19:57:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">3.45</preco>
+        </aluguer>
+        <aluguer numero="55" estado="concluido">
+          <utilizador cc="12365478">
+            <nome>Diogo Filipe Moreira</nome>
+            <morada>
+              <rua>Rua Dr. Magalhães Lemos, 3</rua>
+              <codigoPostal>4615-628</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>219874563</nif>
+            <email>diogo.moreira@outlook.pt</email>
+            <telefone>965478123</telefone>
+            <dataNascimento>1985-01-30</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000008">
+            <marca>Cube</marca>
+            <modelo>Hyde</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-07-12T13:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-12T14:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-12T14:23:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">0.63</preco>
+        </aluguer>
+        <aluguer numero="57" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000003">
+            <marca>Trek</marca>
+            <modelo>FX 2</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-07-14T11:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-14T12:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-14T13:10:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0201</estacaoDevolucao>
+          <preco moeda="EUR">1.67</preco>
+        </aluguer>
+        <aluguer numero="61" estado="concluido">
+          <utilizador cc="14789632">
+            <nome>Inês Carvalho Neto</nome>
+            <morada>
+              <rua>Avenida Dr. Leonardo Coimbra, 77</rua>
+              <codigoPostal>4610-105</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>248963257</nif>
+            <email>ines.neto@hotmail.com</email>
+            <telefone>963258741</telefone>
+            <dataNascimento>1999-06-03</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000005">
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2018</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-07-17T10:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-17T13:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-17T13:46:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">3.27</preco>
+        </aluguer>
+        <aluguer numero="62" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000014">
+            <marca>Riese &amp; Müller</marca>
+            <modelo>Charger4</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>48</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-07-21T13:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-21T15:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-21T15:53:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0401</estacaoDevolucao>
+          <preco moeda="EUR">4.27</preco>
+        </aluguer>
+        <aluguer numero="69" estado="concluido">
+          <utilizador cc="14789632">
+            <nome>Inês Carvalho Neto</nome>
+            <morada>
+              <rua>Avenida Dr. Leonardo Coimbra, 77</rua>
+              <codigoPostal>4610-105</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>248963257</nif>
+            <email>ines.neto@hotmail.com</email>
+            <telefone>963258741</telefone>
+            <dataNascimento>1999-06-03</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000017">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+            <bateria>97</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-07-27T13:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-27T17:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-27T17:13:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">8.43</preco>
+        </aluguer>
+        <aluguer numero="73" estado="cancelado">
+          <utilizador cc="12587496">
+            <nome>João Pedro Magalhães</nome>
+            <morada>
+              <rua>Rua das Flores, 31</rua>
+              <codigoPostal>4615-655</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>224785196</nif>
+            <email>joao.magalhaes@gmail.com</email>
+            <telefone>914785263</telefone>
+            <dataNascimento>1988-04-16</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000016">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>88</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-08-05T12:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-05T14:15:00</dataDevolucaoPrevista>
+          <preco moeda="EUR">0.00</preco>
+        </aluguer>
+        <aluguer numero="74" estado="concluido">
+          <utilizador cc="15963247">
+            <nome>Leonor Faria</nome>
+            <morada>
+              <rua>Rua do Outeiro, 12</rua>
+              <codigoPostal>4610-650</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>259632147</nif>
+            <email>leonor.faria@gmail.com</email>
+            <telefone>927418536</telefone>
+            <dataNascimento>2003-08-27</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000017">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+            <bateria>97</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-08-05T14:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-05T18:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-05T17:39:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">7.30</preco>
+        </aluguer>
+        <aluguer numero="79" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000001">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-08-11T15:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-11T19:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-11T19:19:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">3.82</preco>
+        </aluguer>
+        <aluguer numero="97" estado="concluido">
+          <utilizador cc="12365478">
+            <nome>Diogo Filipe Moreira</nome>
+            <morada>
+              <rua>Rua Dr. Magalhães Lemos, 3</rua>
+              <codigoPostal>4615-628</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>219874563</nif>
+            <email>diogo.moreira@outlook.pt</email>
+            <telefone>965478123</telefone>
+            <dataNascimento>1985-01-30</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000015">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+            <bateria>63</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-09-21T08:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-09-21T11:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-09-21T11:52:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">6.73</preco>
+        </aluguer>
+        <aluguer numero="99" estado="concluido">
+          <utilizador cc="12365478">
+            <nome>Diogo Filipe Moreira</nome>
+            <morada>
+              <rua>Rua Dr. Magalhães Lemos, 3</rua>
+              <codigoPostal>4615-628</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>219874563</nif>
+            <email>diogo.moreira@outlook.pt</email>
+            <telefone>965478123</telefone>
+            <dataNascimento>1985-01-30</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000014">
+            <marca>Riese &amp; Müller</marca>
+            <modelo>Charger4</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>48</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-09-26T08:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-09-26T12:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-09-26T12:23:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">8.27</preco>
+        </aluguer>
+        <aluguer numero="102" estado="concluido">
+          <utilizador cc="15963247">
+            <nome>Leonor Faria</nome>
+            <morada>
+              <rua>Rua do Outeiro, 12</rua>
+              <codigoPostal>4610-650</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>259632147</nif>
+            <email>leonor.faria@gmail.com</email>
+            <telefone>927418536</telefone>
+            <dataNascimento>2003-08-27</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000003">
+            <marca>Trek</marca>
+            <modelo>FX 2</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-10-08T08:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-10-08T11:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-10-08T11:24:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">3.40</preco>
+        </aluguer>
+        <aluguer numero="104" estado="concluido">
+          <utilizador cc="15874123">
+            <nome>Carla Marisa Ribeiro</nome>
+            <morada>
+              <rua>Rua do Mosteiro, 8</rua>
+              <codigoPostal>4610-640</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>257896412</nif>
+            <email>carla.ribeiro@gmail.com</email>
+            <telefone>917896543</telefone>
+            <dataNascimento>2001-11-02</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000002">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-10-22T11:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-10-22T15:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-10-22T15:23:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">3.63</preco>
+        </aluguer>
+        <aluguer numero="107" estado="concluido">
+          <utilizador cc="15963247">
+            <nome>Leonor Faria</nome>
+            <morada>
+              <rua>Rua do Outeiro, 12</rua>
+              <codigoPostal>4610-650</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>259632147</nif>
+            <email>leonor.faria@gmail.com</email>
+            <telefone>927418536</telefone>
+            <dataNascimento>2003-08-27</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000016">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>88</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-11-06T13:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-11-06T15:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-11-06T15:42:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">3.90</preco>
+        </aluguer>
+        <aluguer numero="108" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000007">
+            <marca>Cube</marca>
+            <modelo>Hyde</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-11-08T09:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-11-08T11:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-11-08T11:30:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">2.00</preco>
+        </aluguer>
+        <aluguer numero="110" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000001">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-11-14T20:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-11-14T22:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-11-14T22:02:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">1.28</preco>
+        </aluguer>
+        <aluguer numero="112" estado="cancelado">
+          <utilizador cc="12587496">
+            <nome>João Pedro Magalhães</nome>
+            <morada>
+              <rua>Rua das Flores, 31</rua>
+              <codigoPostal>4615-655</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>224785196</nif>
+            <email>joao.magalhaes@gmail.com</email>
+            <telefone>914785263</telefone>
+            <dataNascimento>1988-04-16</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000008">
+            <marca>Cube</marca>
+            <modelo>Hyde</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-11-22T15:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-11-22T16:15:00</dataDevolucaoPrevista>
+          <preco moeda="EUR">0.00</preco>
+        </aluguer>
+        <aluguer numero="113" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000002">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-11-22T19:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-11-22T21:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-11-22T20:51:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">1.60</preco>
+        </aluguer>
+        <aluguer numero="115" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000011">
+            <marca>Specialized</marca>
+            <modelo>Turbo Vado 3.0</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>75</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-12-02T18:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-12-02T19:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-12-02T19:49:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">2.13</preco>
+        </aluguer>
+      </historico>
+    </estacao>
+    <estacao codigo="BP0302">
+      <nome>Estação ESTG Lixa</nome>
+      <localizacao>Rua da Escola, Lixa</localizacao>
+      <capacidade>8</capacidade>
+      <alugueresAtivos>
+        <aluguer numero="125" estado="ativo">
+          <utilizador cc="12587496">
+            <nome>João Pedro Magalhães</nome>
+            <morada>
+              <rua>Rua das Flores, 31</rua>
+              <codigoPostal>4615-655</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>224785196</nif>
+            <email>joao.magalhaes@gmail.com</email>
+            <telefone>914785263</telefone>
+            <dataNascimento>1988-04-16</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000016">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>88</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-12-04T08:55:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-12-04T09:55:00</dataDevolucaoPrevista>
+          <preco moeda="EUR">2.00</preco>
+        </aluguer>
+      </alugueresAtivos>
+      <historico>
+        <aluguer numero="4" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000016">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+            <bateria>88</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-01-16T12:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-01-16T14:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-01-16T14:26:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">3.87</preco>
+        </aluguer>
+        <aluguer numero="21" estado="concluido">
+          <utilizador cc="12365478">
+            <nome>Diogo Filipe Moreira</nome>
+            <morada>
+              <rua>Rua Dr. Magalhães Lemos, 3</rua>
+              <codigoPostal>4615-628</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>219874563</nif>
+            <email>diogo.moreira@outlook.pt</email>
+            <telefone>965478123</telefone>
+            <dataNascimento>1985-01-30</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000012">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>99</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-04-14T15:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-04-14T16:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-04-14T17:08:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">2.77</preco>
+        </aluguer>
+        <aluguer numero="22" estado="concluido">
+          <utilizador cc="15963247">
+            <nome>Leonor Faria</nome>
+            <morada>
+              <rua>Rua do Outeiro, 12</rua>
+              <codigoPostal>4610-650</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>259632147</nif>
+            <email>leonor.faria@gmail.com</email>
+            <telefone>927418536</telefone>
+            <dataNascimento>2003-08-27</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000013">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>100</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-04-17T20:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-04-18T00:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-04-18T00:19:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">8.13</preco>
+        </aluguer>
+        <aluguer numero="34" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000006">
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-05-24T16:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-05-24T17:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-05-24T16:55:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">0.50</preco>
+        </aluguer>
+        <aluguer numero="41" estado="concluido">
+          <utilizador cc="15963247">
+            <nome>Leonor Faria</nome>
+            <morada>
+              <rua>Rua do Outeiro, 12</rua>
+              <codigoPostal>4610-650</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>259632147</nif>
+            <email>leonor.faria@gmail.com</email>
+            <telefone>927418536</telefone>
+            <dataNascimento>2003-08-27</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000018">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>91</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-06-05T14:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-06-05T16:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-06-05T16:36:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">3.70</preco>
+        </aluguer>
+        <aluguer numero="43" estado="concluido">
+          <utilizador cc="12587496">
+            <nome>João Pedro Magalhães</nome>
+            <morada>
+              <rua>Rua das Flores, 31</rua>
+              <codigoPostal>4615-655</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>224785196</nif>
+            <email>joao.magalhaes@gmail.com</email>
+            <telefone>914785263</telefone>
+            <dataNascimento>1988-04-16</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000008">
+            <marca>Cube</marca>
+            <modelo>Hyde</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-06-17T19:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-06-17T20:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-06-17T20:33:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">1.05</preco>
+        </aluguer>
+        <aluguer numero="48" estado="concluido">
+          <utilizador cc="14789632">
+            <nome>Inês Carvalho Neto</nome>
+            <morada>
+              <rua>Avenida Dr. Leonardo Coimbra, 77</rua>
+              <codigoPostal>4610-105</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>248963257</nif>
+            <email>ines.neto@hotmail.com</email>
+            <telefone>963258741</telefone>
+            <dataNascimento>1999-06-03</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000014">
+            <marca>Riese &amp; Müller</marca>
+            <modelo>Charger4</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>48</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-06-27T15:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-06-27T16:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-06-27T17:01:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">4.03</preco>
+        </aluguer>
+        <aluguer numero="53" estado="concluido">
+          <utilizador cc="11478523">
+            <nome>Fernando José Teixeira</nome>
+            <morada>
+              <rua>Rua da Estação, 210</rua>
+              <codigoPostal>4610-104</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>198745632</nif>
+            <email>fernando.teixeira@sapo.pt</email>
+            <telefone>253914785</telefone>
+            <dataNascimento>1972-09-08</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000001">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-07-06T07:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-06T08:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-06T08:43:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">1.72</preco>
+        </aluguer>
+        <aluguer numero="68" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000013">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>100</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-07-26T15:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-26T16:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-26T17:13:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0301</estacaoDevolucao>
+          <preco moeda="EUR">3.93</preco>
+        </aluguer>
+        <aluguer numero="71" estado="concluido">
+          <utilizador cc="15874123">
+            <nome>Carla Marisa Ribeiro</nome>
+            <morada>
+              <rua>Rua do Mosteiro, 8</rua>
+              <codigoPostal>4610-640</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>257896412</nif>
+            <email>carla.ribeiro@gmail.com</email>
+            <telefone>917896543</telefone>
+            <dataNascimento>2001-11-02</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000004">
+            <marca>Trek</marca>
+            <modelo>FX 2</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-08-02T20:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-02T22:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-02T23:10:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">2.67</preco>
+        </aluguer>
+        <aluguer numero="82" estado="concluido">
+          <utilizador cc="12365478">
+            <nome>Diogo Filipe Moreira</nome>
+            <morada>
+              <rua>Rua Dr. Magalhães Lemos, 3</rua>
+              <codigoPostal>4615-628</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>219874563</nif>
+            <email>diogo.moreira@outlook.pt</email>
+            <telefone>965478123</telefone>
+            <dataNascimento>1985-01-30</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000009">
+            <marca>Btwin</marca>
+            <modelo>Riverside 500</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2017</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-08-17T14:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-17T15:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-17T16:01:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">1.52</preco>
+        </aluguer>
+        <aluguer numero="88" estado="cancelado">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000008">
+            <marca>Cube</marca>
+            <modelo>Hyde</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-08-25T18:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-25T20:30:00</dataDevolucaoPrevista>
+          <preco moeda="EUR">0.00</preco>
+        </aluguer>
+        <aluguer numero="101" estado="concluido">
+          <utilizador cc="17852369">
+            <nome>Gabriela Mendes</nome>
+            <morada>
+              <rua>Rua da Escola, 56</rua>
+              <codigoPostal>4615-601</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>271458963</nif>
+            <email>gabriela.mendes@gmail.com</email>
+            <telefone>938521476</telefone>
+            <dataNascimento>2009-02-11</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000003">
+            <marca>Trek</marca>
+            <modelo>FX 2</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-10-03T07:45:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-10-03T10:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-10-03T10:51:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">3.10</preco>
+        </aluguer>
+        <aluguer numero="106" estado="concluido">
+          <utilizador cc="13987412">
+            <nome>Bruno Miguel Costa</nome>
+            <morada>
+              <rua>Avenida da Liberdade, 120</rua>
+              <codigoPostal>4610-150</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>231478965</nif>
+            <email>bruno.costa@hotmail.com</email>
+            <telefone>936547821</telefone>
+            <dataNascimento>1990-07-22</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000017">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+            <bateria>97</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-10-28T16:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-10-28T17:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-10-28T17:37:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">2.23</preco>
+        </aluguer>
+        <aluguer numero="118" estado="concluido">
+          <utilizador cc="14789632">
+            <nome>Inês Carvalho Neto</nome>
+            <morada>
+              <rua>Avenida Dr. Leonardo Coimbra, 77</rua>
+              <codigoPostal>4610-105</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>248963257</nif>
+            <email>ines.neto@hotmail.com</email>
+            <telefone>963258741</telefone>
+            <dataNascimento>1999-06-03</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000017">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+            <bateria>97</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-12-03T15:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-12-03T17:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-12-03T17:19:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0302</estacaoDevolucao>
+          <preco moeda="EUR">3.63</preco>
+        </aluguer>
+      </historico>
+    </estacao>
+  </freguesia>
+  <freguesia codigo="04" nome="Idães">
+    <estacao codigo="BP0401">
+      <nome>Idães Centro</nome>
+      <localizacao>Largo da Igreja, Idães</localizacao>
+      <capacidade>6</capacidade>
+      <alugueresAtivos>
+        <aluguer numero="119" estado="ativo">
+          <utilizador cc="11478523">
+            <nome>Fernando José Teixeira</nome>
+            <morada>
+              <rua>Rua da Estação, 210</rua>
+              <codigoPostal>4610-104</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>198745632</nif>
+            <email>fernando.teixeira@sapo.pt</email>
+            <telefone>253914785</telefone>
+            <dataNascimento>1972-09-08</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000005">
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2018</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-12-03T17:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-12-03T19:00:00</dataDevolucaoPrevista>
+          <preco moeda="EUR">2.00</preco>
+        </aluguer>
+      </alugueresAtivos>
+      <historico>
+        <aluguer numero="8" estado="concluido">
+          <utilizador cc="13698521">
+            <nome>Hugo Alexandre Sousa</nome>
+            <morada>
+              <rua>Rua de São Jorge, 9</rua>
+              <codigoPostal>4610-210</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>236985214</nif>
+            <email>hugo.sousa@gmail.com</email>
+            <telefone>916325874</telefone>
+            <dataNascimento>1995-12-25</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000006">
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-02-10T09:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-02-10T12:30:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-02-10T12:11:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0401</estacaoDevolucao>
+          <preco moeda="EUR">2.68</preco>
+        </aluguer>
+        <aluguer numero="29" estado="concluido">
+          <utilizador cc="15963247">
+            <nome>Leonor Faria</nome>
+            <morada>
+              <rua>Rua do Outeiro, 12</rua>
+              <codigoPostal>4610-650</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>259632147</nif>
+            <email>leonor.faria@gmail.com</email>
+            <telefone>927418536</telefone>
+            <dataNascimento>2003-08-27</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000009">
+            <marca>Btwin</marca>
+            <modelo>Riverside 500</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2017</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-05-09T13:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-05-09T14:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-05-09T13:42:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0401</estacaoDevolucao>
+          <preco moeda="EUR">0.50</preco>
+        </aluguer>
+        <aluguer numero="31" estado="concluido">
+          <utilizador cc="14582367">
+            <nome>Ana Sofia Pereira</nome>
+            <morada>
+              <rua>Rua de Santa Quitéria, 45</rua>
+              <codigoPostal>4610-116</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>245871236</nif>
+            <email>ana.pereira@gmail.com</email>
+            <telefone>912345678</telefone>
+            <dataNascimento>1998-03-14</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000012">
+            <marca>Cube</marca>
+            <modelo>Kathmandu Hybrid</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>99</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-05-10T20:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-05-10T21:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-05-10T21:13:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0401</estacaoDevolucao>
+          <preco moeda="EUR">1.93</preco>
+        </aluguer>
+        <aluguer numero="32" estado="concluido">
+          <utilizador cc="16547893">
+            <nome>Eduarda Lopes Silva</nome>
+            <morada>
+              <rua>Travessa da Igreja, 17</rua>
+              <codigoPostal>4610-305</codigoPostal>
+              <localidade>Idães</localidade>
+            </morada>
+            <nif>263147852</nif>
+            <email>eduarda.silva@gmail.com</email>
+            <telefone>924785136</telefone>
+            <dataNascimento>2004-05-19</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000014">
+            <marca>Riese &amp; Müller</marca>
+            <modelo>Charger4</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+            <bateria>48</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-05-12T09:30:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-05-12T11:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-05-12T11:16:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0401</estacaoDevolucao>
+          <preco moeda="EUR">3.53</preco>
+        </aluguer>
+        <aluguer numero="56" estado="concluido">
+          <utilizador cc="15963247">
+            <nome>Leonor Faria</nome>
+            <morada>
+              <rua>Rua do Outeiro, 12</rua>
+              <codigoPostal>4610-650</codigoPostal>
+              <localidade>Pombeiro</localidade>
+            </morada>
+            <nif>259632147</nif>
+            <email>leonor.faria@gmail.com</email>
+            <telefone>927418536</telefone>
+            <dataNascimento>2003-08-27</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000001">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-07-13T17:00:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-07-13T19:00:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-07-13T19:29:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0401</estacaoDevolucao>
+          <preco moeda="EUR">2.48</preco>
+        </aluguer>
+        <aluguer numero="70" estado="concluido">
+          <utilizador cc="13698521">
+            <nome>Hugo Alexandre Sousa</nome>
+            <morada>
+              <rua>Rua de São Jorge, 9</rua>
+              <codigoPostal>4610-210</codigoPostal>
+              <localidade>Felgueiras</localidade>
+            </morada>
+            <nif>236985214</nif>
+            <email>hugo.sousa@gmail.com</email>
+            <telefone>916325874</telefone>
+            <dataNascimento>1995-12-25</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000002">
+            <marca>Orbea</marca>
+            <modelo>Vector 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2019</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataLevantamento>2026-08-02T20:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-08-02T21:45:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-08-02T21:28:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0401</estacaoDevolucao>
+          <preco moeda="EUR">1.22</preco>
+        </aluguer>
+        <aluguer numero="96" estado="concluido">
+          <utilizador cc="12587496">
+            <nome>João Pedro Magalhães</nome>
+            <morada>
+              <rua>Rua das Flores, 31</rua>
+              <codigoPostal>4615-655</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>224785196</nif>
+            <email>joao.magalhaes@gmail.com</email>
+            <telefone>914785263</telefone>
+            <dataNascimento>1988-04-16</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000017">
+            <marca>Giant</marca>
+            <modelo>Explore E+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+            <bateria>97</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-09-19T10:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-09-19T14:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-09-19T14:44:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0401</estacaoDevolucao>
+          <preco moeda="EUR">8.97</preco>
+        </aluguer>
+        <aluguer numero="114" estado="concluido">
+          <utilizador cc="17852369">
+            <nome>Gabriela Mendes</nome>
+            <morada>
+              <rua>Rua da Escola, 56</rua>
+              <codigoPostal>4615-601</codigoPostal>
+              <localidade>Lixa</localidade>
+            </morada>
+            <nif>271458963</nif>
+            <email>gabriela.mendes@gmail.com</email>
+            <telefone>938521476</telefone>
+            <dataNascimento>2009-02-11</dataNascimento>
+          </utilizador>
+          <bicicleta numeroSerie="SN-000015">
+            <marca>Orbea</marca>
+            <modelo>Optima E50</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+            <bateria>63</bateria>
+          </bicicleta>
+          <dataLevantamento>2026-12-01T19:15:00</dataLevantamento>
+          <dataDevolucaoPrevista>2026-12-01T21:15:00</dataDevolucaoPrevista>
+          <dataDevolucaoEfetiva>2026-12-01T20:56:00</dataDevolucaoEfetiva>
+          <estacaoDevolucao>BP0401</estacaoDevolucao>
+          <preco moeda="EUR">3.37</preco>
+        </aluguer>
+      </historico>
+    </estacao>
+  </freguesia>
+</rede>

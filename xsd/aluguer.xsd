@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  aluguer.xsd - Alugueres ativos e terminados (histórico).
+  Usa utilizadorTipo, bicicletaTipo e tipos de tipos.xsd. Incluído por rede.xsd.
+
+  Um aluguer ATIVO tem estado="ativo" e fica dentro de <alugueresAtivos>.
+  Um aluguer TERMINADO tem estado="concluido" ou "cancelado" e fica dentro de <historico>.
+  Esta separação permite à rede.xsd garantir (com xs:unique) que cada
+  utilizador só tem 1 aluguer ativo.
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <!-- Elementos comuns a todos os alugueres (reutilizados pelos dois tipos) -->
+  <xs:group name="dadosAluguerGrupo">
+    <xs:sequence>
+      <xs:element name="utilizador" type="utilizadorTipo"/>
+      <xs:element name="bicicleta" type="bicicletaTipo"/>
+      <xs:element name="dataLevantamento" type="xs:dateTime"/>
+      <xs:element name="dataDevolucaoPrevista" type="xs:dateTime"/>
+    </xs:sequence>
+  </xs:group>
+
+  <xs:complexType name="aluguerAtivoTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Aluguer em curso. O preço é o valor previsto até à devolução prevista.</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:group ref="dadosAluguerGrupo"/>
+      <xs:element name="preco" type="precoTipo"/>
+    </xs:sequence>
+    <xs:attribute name="numero" type="xs:positiveInteger" use="required"/>
+    <xs:attribute name="estado" type="estadoAtivoTipo" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="aluguerTerminadoTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Aluguer concluído (com data e estação de devolução efetiva) ou cancelado.</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:group ref="dadosAluguerGrupo"/>
+      <xs:element name="dataDevolucaoEfetiva" type="xs:dateTime" minOccurs="0"/>
+      <xs:element name="estacaoDevolucao" type="codigoEstacaoTipo" minOccurs="0"/>
+      <xs:element name="preco" type="precoTipo"/>
+    </xs:sequence>
+    <xs:attribute name="numero" type="xs:positiveInteger" use="required"/>
+    <xs:attribute name="estado" type="estadoTerminadoTipo" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="alugueresAtivosTipo">
+    <xs:sequence>
+      <xs:element name="aluguer" type="aluguerAtivoTipo" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="historicoTipo">
+    <xs:sequence>
+      <xs:element name="aluguer" type="aluguerTerminadoTipo" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+</xs:schema>

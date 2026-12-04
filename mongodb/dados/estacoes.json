@@ -1,0 +1,62 @@
+[
+  {
+    "codigo": "BP0101",
+    "nome": "Praça da República",
+    "localizacao": "Praça da República, Felgueiras",
+    "capacidade": 12,
+    "freguesia": {
+      "codigo": "01",
+      "nome": "Margaride"
+    }
+  },
+  {
+    "codigo": "BP0102",
+    "nome": "Parque da Cidade",
+    "localizacao": "Avenida Dr. Leonardo Coimbra, Felgueiras",
+    "capacidade": 10,
+    "freguesia": {
+      "codigo": "01",
+      "nome": "Margaride"
+    }
+  },
+  {
+    "codigo": "BP0201",
+    "nome": "Mosteiro de Pombeiro",
+    "localizacao": "Largo do Mosteiro, Pombeiro",
+    "capacidade": 8,
+    "freguesia": {
+      "codigo": "02",
+      "nome": "Pombeiro"
+    }
+  },
+  {
+    "codigo": "BP0301",
+    "nome": "Centro da Lixa",
+    "localizacao": "Praça Dr. Teixeira de Vasconcelos, Lixa",
+    "capacidade": 10,
+    "freguesia": {
+      "codigo": "03",
+      "nome": "Lixa"
+    }
+  },
+  {
+    "codigo": "BP0302",
+    "nome": "Estação ESTG Lixa",
+    "localizacao": "Rua da Escola, Lixa",
+    "capacidade": 8,
+    "freguesia": {
+      "codigo": "03",
+      "nome": "Lixa"
+    }
+  },
+  {
+    "codigo": "BP0401",
+    "nome": "Idães Centro",
+    "localizacao": "Largo da Igreja, Idães",
+    "capacidade": 6,
+    "freguesia": {
+      "codigo": "04",
+      "nome": "Idães"
+    }
+  }
+]

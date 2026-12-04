@@ -1,0 +1,340 @@
+{
+  "info": {
+    "name": "PEID - Bicicletas Partilhadas (BaseX RESTXQ)",
+    "description": "Pedidos HTTP à REST API do BaseX. Variável {{url}} = http://localhost:8080. Os pedidos POST/PUT alteram a BD: para repor, correr basex/criar_bd.xq.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "url",
+      "value": "http://localhost:8080"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Endpoints do enunciado",
+      "item": [
+        {
+          "name": "Alugueres ativos da estação BP0101",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "Lista os alugueres ativos de uma estação.",
+            "url": {
+              "raw": "{{url}}/bicicletas/estacoes/BP0101/alugueres/ativos",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "bicicletas",
+                "estacoes",
+                "BP0101",
+                "alugueres",
+                "ativos"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Alugueres ativos - estação inexistente (404)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "Erro 404.",
+            "url": {
+              "raw": "{{url}}/bicicletas/estacoes/XX9999/alugueres/ativos",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "bicicletas",
+                "estacoes",
+                "XX9999",
+                "alugueres",
+                "ativos"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Bicicletas alugadas por freguesia",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "Quantidade de bicicletas alugadas por freguesia.",
+            "url": {
+              "raw": "{{url}}/bicicletas/freguesias/bicicletas-alugadas",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "bicicletas",
+                "freguesias",
+                "bicicletas-alugadas"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Total de alugueres",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "Total de alugueres em todas as estações.",
+            "url": {
+              "raw": "{{url}}/bicicletas/alugueres/total",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "bicicletas",
+                "alugueres",
+                "total"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Endpoints extra",
+      "item": [
+        {
+          "name": "Alugueres ativos (todas as estações)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{url}}/bicicletas/alugueres/ativos",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "bicicletas",
+                "alugueres",
+                "ativos"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Estações e ocupação",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{url}}/bicicletas/estacoes",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "bicicletas",
+                "estacoes"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Alugueres em atraso",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{url}}/bicicletas/alugueres/atrasados",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "bicicletas",
+                "alugueres",
+                "atrasados"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Histórico do utilizador 14582367",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{url}}/bicicletas/utilizadores/14582367/alugueres",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "bicicletas",
+                "utilizadores",
+                "14582367",
+                "alugueres"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Estatísticas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{url}}/bicicletas/estatisticas",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "bicicletas",
+                "estatisticas"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Alterar dados (POST/PUT)",
+      "item": [
+        {
+          "name": "Criar aluguer (201)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/xml"
+              }
+            ],
+            "description": "Bruno (sem aluguer ativo) aluga a SN-000008 na BP0102.",
+            "url": {
+              "raw": "{{url}}/bicicletas/estacoes/BP0102/alugueres",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "bicicletas",
+                "estacoes",
+                "BP0102",
+                "alugueres"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "<pedido>\n  <cc>13987412</cc>\n  <numeroSerie>SN-000008</numeroSerie>\n  <horas>2</horas>\n</pedido>",
+              "options": {
+                "raw": {
+                  "language": "xml"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Criar aluguer - utilizador já com aluguer ativo (409)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/xml"
+              }
+            ],
+            "description": "Demonstra a regra de 1 aluguer ativo por utilizador.",
+            "url": {
+              "raw": "{{url}}/bicicletas/estacoes/BP0102/alugueres",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "bicicletas",
+                "estacoes",
+                "BP0102",
+                "alugueres"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "<pedido>\n  <cc>14582367</cc>\n  <numeroSerie>SN-000001</numeroSerie>\n  <horas>1</horas>\n</pedido>",
+              "options": {
+                "raw": {
+                  "language": "xml"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Criar aluguer - bicicleta já alugada (409)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/xml"
+              }
+            ],
+            "description": "",
+            "url": {
+              "raw": "{{url}}/bicicletas/estacoes/BP0101/alugueres",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "bicicletas",
+                "estacoes",
+                "BP0101",
+                "alugueres"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "<pedido>\n  <cc>15874123</cc>\n  <numeroSerie>SN-000010</numeroSerie>\n  <horas>1</horas>\n</pedido>",
+              "options": {
+                "raw": {
+                  "language": "xml"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Devolver bicicleta do aluguer 122",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/xml"
+              }
+            ],
+            "description": "Passa o aluguer para o histórico com estado concluido.",
+            "url": {
+              "raw": "{{url}}/bicicletas/alugueres/122/devolucao",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "bicicletas",
+                "alugueres",
+                "122",
+                "devolucao"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "<devolucao>\n  <estacao>BP0102</estacao>\n</devolucao>",
+              "options": {
+                "raw": {
+                  "language": "xml"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+# zip final da entrega (gera-se no fim)
+PEID_DWDM_*.zip

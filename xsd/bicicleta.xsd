@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  bicicleta.xsd - Dados da bicicleta alugada.
+  Usa tipos de tipos.xsd. Incluído por rede.xsd.
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <xs:complexType name="bicicletaTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Bicicleta identificada pelo número de série. O elemento bateria só se usa nas elétricas.</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="marca" type="textoCurtoTipo"/>
+      <xs:element name="modelo" type="textoCurtoTipo"/>
+      <xs:element name="tipo" type="tipoBicicletaTipo"/>
+      <xs:element name="anoFabrico" type="anoFabricoTipo"/>
+      <xs:element name="estadoConservacao" type="estadoConservacaoTipo"/>
+      <xs:element name="bateria" type="bateriaTipo" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="numeroSerie" type="numeroSerieTipo" use="required"/>
+  </xs:complexType>
+
+</xs:schema>

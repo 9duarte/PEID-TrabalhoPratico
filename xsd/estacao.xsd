@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  estacao.xsd - Estações e freguesias.
+  Usa os tipos de aluguer.xsd e tipos.xsd. Incluído por rede.xsd.
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <xs:complexType name="estacaoTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Estação da rede com os seus alugueres ativos e o histórico de alugueres.</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="nome" type="textoCurtoTipo"/>
+      <xs:element name="localizacao" type="textoCurtoTipo"/>
+      <xs:element name="capacidade" type="capacidadeTipo"/>
+      <xs:element name="alugueresAtivos" type="alugueresAtivosTipo"/>
+      <xs:element name="historico" type="historicoTipo"/>
+    </xs:sequence>
+    <xs:attribute name="codigo" type="codigoEstacaoTipo" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="freguesiaTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Freguesia com no máximo 2 estações.</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="estacao" type="estacaoTipo" minOccurs="1" maxOccurs="2"/>
+    </xs:sequence>
+    <xs:attribute name="codigo" type="codigoFreguesiaTipo" use="required"/>
+    <xs:attribute name="nome" type="textoCurtoTipo" use="required"/>
+  </xs:complexType>
+
+</xs:schema>

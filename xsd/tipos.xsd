@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  tipos.xsd - Tipos simples reutilizáveis (restrições / facets).
+  Incluído por rede.xsd.
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <!-- ===================== Estações e freguesias ===================== -->
+
+  <xs:simpleType name="codigoEstacaoTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Código único da estação: 2 letras maiúsculas seguidas de 4 números (ex.: BP0101).</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[A-Z]{2}[0-9]{4}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="codigoFreguesiaTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Código da freguesia com 2 algarismos (01 a 99).</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{2}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="capacidadeTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Número de docas (bicicletas) de uma estação.</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:positiveInteger">
+      <xs:maxInclusive value="50"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="textoCurtoTipo">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="2"/>
+      <xs:maxLength value="100"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- ===================== Utilizador ===================== -->
+
+  <xs:simpleType name="ccTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Número do cartão de cidadão: 8 algarismos.</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{8}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="nifTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>NIF português: 9 algarismos, não começa por 0.</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[1-9][0-9]{8}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="emailTipo">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="100"/>
+      <xs:pattern value="[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="telefoneTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Telefone português: telemóvel (91, 92, 93, 96) ou fixo (2xxxxxxxx).</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:pattern value="9[1236][0-9]{7}|2[0-9]{8}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="codigoPostalTipo">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{4}-[0-9]{3}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="dataNascimentoTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Data de nascimento (AAAA-MM-DD). A idade mínima de 16 anos é verificada na REST API.</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:date">
+      <xs:minInclusive value="1900-01-01"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- ===================== Bicicleta ===================== -->
+
+  <xs:simpleType name="numeroSerieTipo">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="SN-[0-9]{6}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="tipoBicicletaTipo">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="convencional"/>
+      <xs:enumeration value="eletrica"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="estadoConservacaoTipo">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="novo"/>
+      <xs:enumeration value="bom"/>
+      <xs:enumeration value="razoavel"/>
+      <xs:enumeration value="mau"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="anoFabricoTipo">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="2010"/>
+      <xs:maxInclusive value="2027"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="bateriaTipo">
+    <xs:annotation xml:lang="pt">
+      <xs:documentation>Nível de bateria (%) das bicicletas elétricas.</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="0"/>
+      <xs:maxInclusive value="100"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- ===================== Aluguer ===================== -->
+
+  <xs:simpleType name="estadoAtivoTipo">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="ativo"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="estadoTerminadoTipo">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="concluido"/>
+      <xs:enumeration value="cancelado"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="valorPrecoTipo">
+    <xs:restriction base="xs:decimal">
+      <xs:minInclusive value="0"/>
+      <xs:fractionDigits value="2"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="moedaTipo">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[A-Z]{3}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Elemento complexo apenas com texto e atributo (simpleContent) -->
+  <xs:complexType name="precoTipo">
+    <xs:simpleContent>
+      <xs:extension base="valorPrecoTipo">
+        <xs:attribute name="moeda" type="moedaTipo" default="EUR"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+</xs:schema>
